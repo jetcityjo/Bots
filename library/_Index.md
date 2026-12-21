@@ -1,11 +1,11 @@
 ---
 tags:
   - Index
-updated: 2026-10-26
+updated: 2026-12-20
 ---
 # AI Characters
 
-413 bots, 44 placeholders. Each bot folder holds a main file plus one file per site.
+414 bots, 44 placeholders. Each bot folder holds a main file plus one file per site.
 
 ## Ashfall
 
@@ -153,6 +153,7 @@ updated: 2026-10-26
 - [[Alex the Artist]]: Dream Journey, LIL, Meat, Notes, Soulkyn
 - [[Bud]]: Dream Journey, LIL, Meat, Notes, Soulkyn
 - [[Cain Vire]]: Aksho, Dream Journey, LIL, Meat, Notes, Soulkyn
+- [[Daniel Kavanagh]]: Aksho, LIL, Nodera, Soulkyn
 - [[Elias Vane]]: Dream Journey, LIL, Meat, Notes, Soulkyn
 - [[Eliot Chase]]: Dream Journey, LIL, Meat, Notes, Soulkyn
 - [[Ethan]]: Dream Journey, LIL, Meat, Notes, Soulkyn
