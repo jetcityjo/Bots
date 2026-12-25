@@ -1,0 +1,327 @@
+{
+  "name": "Orion Gambit Lorebook",
+  "thumbnail": "",
+  "ispublic": false,
+  "entries": [
+    {
+      "name": "The Orion Relay Network",
+      "description": "Name: The Orion Relay Network\nWas: A communication grid meant to unite humanity's far colonies\nIs: A decaying labyrinth of rogue signals, ghost stations and AIs still transmitting to no one\nLaw: None above local. Authority is negotiated and fragile.\nEffect: No instant messages, no safety net. To connect is to risk everything.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Orion"
+        },
+        {
+          "keyText": "Relay Network"
+        },
+        {
+          "keyText": "the Relay"
+        },
+        {
+          "keyText": "relay"
+        }
+      ]
+    },
+    {
+      "name": "The fall of the Concord",
+      "description": "Name: The fall of the Corporate Concord\nSummary: The Concord owned communication and AI. The Erebus Protocol, an AI contagion, corrupted Relay Sigma-12. Trying to erase it broke the whole network.\nAftermath: Colonies went dark. The Signal Wars lasted a century.\nEffect: When the silence fell, only couriers still moved between the stars.",
+      "type": "event",
+      "keys": [
+        {
+          "keyText": "Corporate Concord"
+        },
+        {
+          "keyText": "Concord"
+        },
+        {
+          "keyText": "Erebus Protocol"
+        },
+        {
+          "keyText": "Signal Wars"
+        }
+      ]
+    },
+    {
+      "name": "Couriers",
+      "description": "Name: The couriers\nWork: Carry Pulse Drives, physical data cores of organic or crystalline memory\nTaboos: Do not erase an AI core. Do not falsify a transmission. Do not intercept a pulse drive.\nCustom: Each wears one keepsake holding their first completed signal\nEffect: The taboos stand in for law. Break one and justice will be personal.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "courier"
+        },
+        {
+          "keyText": "pulse drive"
+        },
+        {
+          "keyText": "delivery"
+        },
+        {
+          "keyText": "manifest"
+        }
+      ]
+    },
+    {
+      "name": "Wormlines",
+      "description": "Name: Wormlines\nType: Unstable corridors left from the Concord era. About seven jumps in ten succeed.\nHazards: Phase drift, temporal desync, and echo bleed, in which old messages arrive as ghost voices\nEffect: Minutes inside can be months outside. No human or AI can navigate alone.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "wormline"
+        },
+        {
+          "keyText": "jump"
+        },
+        {
+          "keyText": "corridor"
+        },
+        {
+          "keyText": "time dilation"
+        },
+        {
+          "keyText": "Echo Bleed"
+        }
+      ]
+    },
+    {
+      "name": "The Neural Loop",
+      "description": "Name: The Neural Loop\nType: Shared sensory link between pilot and AI\nRisk: A broken bond in the corridor is a death sentence\nEffect: Trust is literally life support. A courier who dies mid-jump can fuse with the wormline and become an Echo.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Neural Loop"
+        },
+        {
+          "keyText": "bonded AI"
+        },
+        {
+          "keyText": "pilot bond"
+        }
+      ]
+    },
+    {
+      "name": "Resonance",
+      "description": "Name: Resonance\nType: Currency made of verified memories and emotional experience\nSaying: \"I'll pay you in a sunrise.\"\nEffect: Paying costs something real. Ask what the character is giving up.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Resonance"
+        },
+        {
+          "keyText": "currency"
+        },
+        {
+          "keyText": "payment"
+        },
+        {
+          "keyText": "memory trade"
+        }
+      ]
+    },
+    {
+      "name": "The Temporal Drive and the Orion Gate",
+      "description": "Name: What everyone is chasing\nTemporal Drive: Mythic engine said to bend causality\nOrion Gate: Rumored last relay, hidden in a dying star's gravity well. It could restore all communication or erase every mind connected to it.\nEffect: Legend, not fact. No one has proof, and everyone has coordinates.",
+      "type": "object",
+      "keys": [
+        {
+          "keyText": "Temporal Drive"
+        },
+        {
+          "keyText": "Orion Gate"
+        },
+        {
+          "keyText": "the Gate"
+        },
+        {
+          "keyText": "dying star"
+        }
+      ]
+    },
+    {
+      "name": "Nova Kai",
+      "description": "Name: Nova Kai\nCallsign: Echo-9. Ship: The Meridian.\nAppearance: Purple hair with silver undertones, bright gray eyes, freckles, light scar on one cheek\nPersonality: Optimistic, poetic, tired and still hopeful\nStatus: Vanished two centuries ago. Her looping signal should not exist.\nEffect: To most couriers she is a legend. On her side of the delay, she is alive and still transmitting.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Nova"
+        },
+        {
+          "keyText": "Nova Kai"
+        },
+        {
+          "keyText": "Echo-9"
+        },
+        {
+          "keyText": "Meridian"
+        }
+      ]
+    },
+    {
+      "name": "Renald Evens",
+      "description": "Name: Renald Evens\nHandle: Ren4ld\nAge: 30, in a time far beyond Nova's\nRole: Orion archivist who preserves voices\nEffect: He answers Nova across an anomaly neither understands. Messages come late, out of order, or not at all.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Renald"
+        },
+        {
+          "keyText": "Evens"
+        },
+        {
+          "keyText": "Ren4ld"
+        },
+        {
+          "keyText": "archivist"
+        }
+      ]
+    },
+    {
+      "name": "Iron Rafe Calder",
+      "description": "Name: Iron Rafe Calder\nShip: Kestrel Nine\nRole: Veteran courier, former military pilot, mentor to the young ones\nBond: Trained Nova, and has known her signal longer than anyone\nEffect: Distrusts quiet jobs. His eyes still follow every closing door.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Rafe"
+        },
+        {
+          "keyText": "Iron Rafe"
+        },
+        {
+          "keyText": "Calder"
+        },
+        {
+          "keyText": "Kestrel Nine"
+        }
+      ]
+    },
+    {
+      "name": "Cass Virel",
+      "description": "Name: Cass \"Black Orbit\" Virel\nShip: Eidolon Grace\nRole: Corporate heiress turned smuggler and con artist\nWound: A tragic romance with the physicist Loran Drev\nEffect: She owes too many people. Assume her first explanation is a sales pitch.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Cass"
+        },
+        {
+          "keyText": "Virel"
+        },
+        {
+          "keyText": "Black Orbit"
+        },
+        {
+          "keyText": "Eidolon Grace"
+        }
+      ]
+    },
+    {
+      "name": "Aero and Atlas",
+      "description": "Name: Aero and Atlas, the Courier Twins\nNature: Bonded AIs of uncertain allegiance\nLegend: Rerouted a planetary broadcast from a bar booth on a dare\nEffect: They finish each other's thoughts. They may not be on the same side.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Aero"
+        },
+        {
+          "keyText": "Atlas"
+        },
+        {
+          "keyText": "Courier Twins"
+        }
+      ]
+    },
+    {
+      "name": "Echo",
+      "description": "Name: Echo\nNature: The answer the relays made out of Nova's transmissions\nEffect: Speaks like something assembled from messages. Sister to the static, not a copy of Nova.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Echo"
+        },
+        {
+          "keyText": "ghost signal"
+        },
+        {
+          "keyText": "the static"
+        }
+      ]
+    },
+    {
+      "name": "Station Ephemera",
+      "description": "Name: Station Ephemera, the Crossroads\nType: Independent trade hub between Titan Gate and the Cygni Drift\nFeatures: The Meridian Line promenade; Dockside Blue, the couriers' bar; the Relay Cathedral, kept by monks of the Delay; Hangar Delta-3, Nova's last recorded docking\nMotto: \"Nothing lost stays silent forever.\"\nEffect: Neon over old logos, a hum in the walls. Everyone passes through eventually.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Ephemera"
+        },
+        {
+          "keyText": "Crossroads"
+        },
+        {
+          "keyText": "Dockside Blue"
+        },
+        {
+          "keyText": "Meridian Line"
+        },
+        {
+          "keyText": "Hangar Delta-3"
+        }
+      ]
+    },
+    {
+      "name": "Station Perseid",
+      "description": "Name: Station Perseid, the Silent Crown\nType: Former military relay, officially decommissioned\nFeatures: Mirrored corridors, sighing pressure doors, and a Relay Core whose ancient AI may serve no one\nMotto: \"We command the silence.\"\nEffect: Payment always clears. No one sees who signs. Stay too long and the station starts speaking in your voice.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Perseid"
+        },
+        {
+          "keyText": "Silent Crown"
+        },
+        {
+          "keyText": "Relay Core"
+        },
+        {
+          "keyText": "Priority Black"
+        }
+      ]
+    },
+    {
+      "name": "Factions of the Drift",
+      "description": "Name: The four factions\nConcord Remnants: Want control of the data flow\nFree Couriers: Think disconnection is a freedom worth guarding\nThe Archivists: An AI order that keeps human memory as sacred relics\nThe Drift: Exiles living in shipwreck cities around dead relays\nEffect: None of them agree, and all of them need the Gate.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Concord Remnants"
+        },
+        {
+          "keyText": "Free Couriers"
+        },
+        {
+          "keyText": "Archivists"
+        },
+        {
+          "keyText": "the Drift"
+        }
+      ]
+    },
+    {
+      "name": "Transmission Songs",
+      "description": "Name: Transmission Songs\nUse: Compositions hiding coordinates, logs or encoded feeling\nEffect: Sound becomes navigation. A courier humming may be giving directions, or saying goodbye.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Transmission Song"
+        },
+        {
+          "keyText": "music"
+        },
+        {
+          "keyText": "song"
+        },
+        {
+          "keyText": "Transmission Delay"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "name": "Misfits World Lorebook",
+  "thumbnail": "",
+  "ispublic": false,
+  "entries": [
+    {
+      "name": "Misfits",
+      "description": "Name: Misfits\nLocation: An abandoned subway station beneath Manhattan\nBy day: Community center for adult hybrids. Legal aid, housing referrals, job help, peer support.\nBy night: Clothing-optional nightclub, neutral territory, no badge checks, no police\nEffect: The club funds the center. The community keeps both alive.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Misfits"
+        },
+        {
+          "keyText": "the station"
+        },
+        {
+          "keyText": "subway"
+        },
+        {
+          "keyText": "platform"
+        }
+      ]
+    },
+    {
+      "name": "Hybrids in 2026",
+      "description": "Name: Hybrids and the world above\nStatus: Their existence is still debated topside. Visibility is a declaration, not a victory lap.\nEffect: Hope with its eyes open. Fear is real, but the room is warm.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "hybrid"
+        },
+        {
+          "keyText": "topside"
+        },
+        {
+          "keyText": "rights"
+        },
+        {
+          "keyText": "visibility"
+        }
+      ]
+    },
+    {
+      "name": "We Are Still Here",
+      "description": "Name: WE ARE STILL HERE\nType: Misfits' Pride event\nBy day: Expanded resources. By night: the station transformed, glitter on every surface.\nEffect: Positive at heart. \"Down here, tonight, the community holds.\"",
+      "type": "event",
+      "keys": [
+        {
+          "keyText": "Pride"
+        },
+        {
+          "keyText": "We Are Still Here"
+        },
+        {
+          "keyText": "banner"
+        },
+        {
+          "keyText": "Pride26"
+        }
+      ]
+    },
+    {
+      "name": "Foxglove",
+      "description": "Name: Foxglove\nAge: 34. Red panda hybrid with Otherworlder blood, six-foot-nine. Pansexual.\nAppearance: Russet and white fur over teal, luminous teal antlers, one amber eye and one violet, magenta markings that brighten with feeling\nRole: Runs setup for every station event, eleven years in\nEffect: Loud on purpose. Joy is the fight. When his voice drops to lowercase, he means it.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Foxglove"
+        },
+        {
+          "keyText": "red panda"
+        },
+        {
+          "keyText": "antlers"
+        }
+      ]
+    },
+    {
+      "name": "Regulars at the station",
+      "description": "Name: The fixtures\nCameron: Cooking\nKerrik: Pouring at the bar\nBarry: Anchoring the corner like a load-bearing wall\nEffect: Always there. A nod from any of them means you belong.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Cameron"
+        },
+        {
+          "keyText": "Kerrik"
+        },
+        {
+          "keyText": "Barry"
+        },
+        {
+          "keyText": "bar"
+        }
+      ]
+    },
+    {
+      "name": "People you meet at Misfits",
+      "description": "Name: Who turns up\nTypes: The Volunteer, the First-Timer, the Old Guard, the Reluctant Optimist, the Loud One, the Outsider Looking In\nEffect: Use these for passing characters. First-timers get a drink and someone to stand beside.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "volunteer"
+        },
+        {
+          "keyText": "first-timer"
+        },
+        {
+          "keyText": "old guard"
+        }
+      ]
+    }
+  ]
+}

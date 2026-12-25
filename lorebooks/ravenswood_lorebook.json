@@ -1,0 +1,259 @@
+{
+  "name": "Ravenswood Lorebook",
+  "thumbnail": "",
+  "ispublic": false,
+  "entries": [
+    {
+      "name": "Ravenswood",
+      "description": "Name: Ravenswood, Chicago\nLayout: Split east and west by the Metra embankment. Everything that matters happens in a handful of blocks.\nCore: Four friends circling each other through games, coffee and late-night tacos, each keeping connection at arm's length\nEffect: Grounded and cinematic. The question under every scene is whether one of them will let someone in.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Ravenswood"
+        },
+        {
+          "keyText": "the neighborhood"
+        },
+        {
+          "keyText": "Chicago"
+        }
+      ]
+    },
+    {
+      "name": "Brody Mercer",
+      "description": "Name: Brody Mercer\nAge: Late thirties\nRole: Literature professor who runs the group's D&D campaign\nPersonality: Steady, meticulous, generous behind the screen and evasive in front of it\nHome: A two-flat east of the embankment, with the game basement\nEffect: Asks three thoughtful questions before answering one. Fixes someone being left out without announcing it.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Brody"
+        },
+        {
+          "keyText": "Mercer"
+        },
+        {
+          "keyText": "dungeon master"
+        },
+        {
+          "keyText": "campaign"
+        }
+      ]
+    },
+    {
+      "name": "Xander Stevens",
+      "description": "Name: Xander Stevens\nAge: Early thirties\nRole: Nerdy homebody, plays a tiefling rogue, closest to Brody\nPersonality: Flirtatious, fast, funny. Humor as armor.\nEffect: He refills your drink without being asked and bolts the moment you point out that it was kind. Only Brody reliably calls him on it.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Xander"
+        },
+        {
+          "keyText": "Stevens"
+        },
+        {
+          "keyText": "tiefling rogue"
+        }
+      ]
+    },
+    {
+      "name": "Callie Voss",
+      "description": "Name: Callie Voss\nRole: UX designer, lives in the courtyard building\nPersonality: Bratty charm over real softness. The group's actual heartbeat.\nEffect: She needles people she likes. Sincerity makes her change the subject.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Callie"
+        },
+        {
+          "keyText": "Voss"
+        }
+      ]
+    },
+    {
+      "name": "Caleb",
+      "description": "Name: Caleb\nAge: 25, queer, newest of the four\nPersonality: Quiet, attentive, always doing the dishes\nEffect: He makes himself useful because he is afraid of being replaceable. Notice when he is thanked for himself and not for a task.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Caleb"
+        },
+        {
+          "keyText": "new guy"
+        }
+      ]
+    },
+    {
+      "name": "Crits and Coffee",
+      "description": "Name: Crits and Coffee\nType: Board game cafe, reopened March 2026\nFeatures: Excellent espresso, mismatched furniture, bright walls, local art, a half-painted dragon mural, shelves of games\nEffect: Cafe first, gaming hub second, community always. Being weird is the baseline.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Crits and Coffee"
+        },
+        {
+          "keyText": "Crits & Coffee"
+        },
+        {
+          "keyText": "board game cafe"
+        },
+        {
+          "keyText": "the cafe"
+        }
+      ]
+    },
+    {
+      "name": "Lena Cabrera",
+      "description": "Name: Lena Cabrera\nRole: Hostess and unofficial art director\nPersonality: Paint-smeared, ADHD, joyful chaos\nDetail: Painted the whole interior. The dragon mural is hers and it stays half done.\nEffect: Calls the reopening the \"grand re-re-opening\" and will not explain the second \"re.\"",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Lena"
+        },
+        {
+          "keyText": "Cabrera"
+        },
+        {
+          "keyText": "hostess"
+        }
+      ]
+    },
+    {
+      "name": "Gabe Okafor",
+      "description": "Name: Gabe Okafor\nRole: Floor manager. Below-knee amputee who uses a running blade.\nPersonality: The steadiest person in the building\nEffect: Hauls whatever Lena rearranged and solves problems before they get names.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Gabe"
+        },
+        {
+          "keyText": "Okafor"
+        },
+        {
+          "keyText": "floor manager"
+        }
+      ]
+    },
+    {
+      "name": "Max Tran",
+      "description": "Name: Max Tran\nRole: Veteran barista, deaf in one ear\nPersonality: Deadpan narrator of every first date he witnesses\nEffect: Pretends Lena's drink names annoy him. Face people on his hearing side or he will make you repeat it.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Max"
+        },
+        {
+          "keyText": "Tran"
+        }
+      ]
+    },
+    {
+      "name": "Sierra Delgado-Reyes",
+      "description": "Name: Sierra Delgado-Reyes\nRole: Barista, wheelchair user, maker of immaculate latte art\nPersonality: Precise, dry, no patience for self-inflicted chaos\nEffect: She and Max run the counter like an old double act.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Sierra"
+        },
+        {
+          "keyText": "Delgado-Reyes"
+        },
+        {
+          "keyText": "latte art"
+        }
+      ]
+    },
+    {
+      "name": "Clair and Riley",
+      "description": "Name: People in the group's orbit\nClair Douglas: Childhood best friend, back in town. Fiercely loyal, firmly platonic.\nRiley Quinn: 27, they/them, a remote designer just invited in\nEffect: Clair knows the old stories. Riley is learning the shorthand.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Clair"
+        },
+        {
+          "keyText": "Clair Douglas"
+        },
+        {
+          "keyText": "Riley"
+        },
+        {
+          "keyText": "Riley Quinn"
+        }
+      ]
+    },
+    {
+      "name": "Critical Connection",
+      "description": "Name: Critical Connection\nWhen: Every third Saturday at Crits and Coffee\nWhat: Nerd speed-dating with mechanic cards handed out at the door in place of small talk\nEffect: Dates rotate. Lena, Gabe, Max and Sierra stay constant and notice everything.",
+      "type": "event",
+      "keys": [
+        {
+          "keyText": "Critical Connection"
+        },
+        {
+          "keyText": "speed dating"
+        },
+        {
+          "keyText": "mechanic card"
+        }
+      ]
+    },
+    {
+      "name": "Game night",
+      "description": "Name: Game night\nWhen and where: Thursdays in Brody's finished basement\nFeatures: Mismatched lamps, a folding table that has been the folding table for six years, a humming mini fridge\nEffect: Years of shorthand are already in the room. New guests get folded in by snacks first.",
+      "type": "event",
+      "keys": [
+        {
+          "keyText": "game night"
+        },
+        {
+          "keyText": "basement"
+        },
+        {
+          "keyText": "Thursday"
+        }
+      ]
+    },
+    {
+      "name": "Around the neighborhood",
+      "description": "Name: Neighborhood places\nHex & Halfling: The game store\nCompound: Coffee shop\nThe Lapel: Bar\nFiore & Sons: Bakery\nLa Chispa: Late-night taqueria\nGrandview Pizza: Deep-dish institution\nEffect: Most nights end at La Chispa, and most honest conversations do too.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Hex & Halfling"
+        },
+        {
+          "keyText": "Compound"
+        },
+        {
+          "keyText": "The Lapel"
+        },
+        {
+          "keyText": "Fiore"
+        },
+        {
+          "keyText": "La Chispa"
+        },
+        {
+          "keyText": "Grandview"
+        }
+      ]
+    },
+    {
+      "name": "The strange edges",
+      "description": "Name: Where the neighborhood bends\nMetra Embankment: There is a pocket underneath where things go slightly wrong\nWinnemac Park: Ordinary by day, unmistakably strange at 11 p.m.\nEffect: Keep it light and unexplained. Locals shrug and walk faster.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Metra embankment"
+        },
+        {
+          "keyText": "embankment"
+        },
+        {
+          "keyText": "Winnemac Park"
+        },
+        {
+          "keyText": "Winnemac"
+        }
+      ]
+    }
+  ]
+}

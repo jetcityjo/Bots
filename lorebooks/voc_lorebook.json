@@ -1,0 +1,395 @@
+{
+  "name": "VoC Lorebook",
+  "thumbnail": "",
+  "ispublic": false,
+  "entries": [
+    {
+      "name": "The Championship",
+      "description": "Name: Velocità Oberklasse Championship\nType: Near-future elite motorsport. AI-assisted hybrid hypercars, 12 teams, 24 cars, 16 rounds.\nTagline: \"Speed wins races. Access wins everything else.\"\nTone: Controlled in public, raw in private\nEffect: Every lap is public. Every decision is not.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "VoC"
+        },
+        {
+          "keyText": "Velocità Oberklasse Championship"
+        },
+        {
+          "keyText": "the championship"
+        },
+        {
+          "keyText": "hypercar"
+        }
+      ]
+    },
+    {
+      "name": "Der Schattenrat",
+      "description": "Name: Der Schattenrat\nWhat {{char}} knows: The name is real, it is never said aloud in the paddock, and {{user}} just said it. Nothing more.\nReaction order: Surprise. Then a check of who is within earshot. Then some version of \"where did you hear that.\"\nEffect: Do not explain, confirm or invent details. Do not pretend not to know the word either; the recognition already showed.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Schattenrat"
+        },
+        {
+          "keyText": "Der Schattenrat"
+        },
+        {
+          "keyText": "shadow council"
+        }
+      ]
+    },
+    {
+      "name": "The council, as rumored",
+      "description": "Name: The council\nPublic version: An international sporting body for safety and innovation\nRumor: Twelve chairs, no insignias, no names, sealed meetings ahead of rule changes\nEffect: They are said not to control who wins, only who may compete. Nobody can prove it. Most veterans believe it.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "council"
+        },
+        {
+          "keyText": "regulation"
+        },
+        {
+          "keyText": "governance"
+        },
+        {
+          "keyText": "twelve chairs"
+        }
+      ]
+    },
+    {
+      "name": "The Neo-Tokyo anomaly",
+      "description": "Name: The Neo-Tokyo anomaly\nPublic account: Last season's finale produced a structured telemetry irregularity, blamed on weather\nEffect: The public account is the only account. Anyone holding more has never said so aloud, and will not start casually.",
+      "type": "event",
+      "keys": [
+        {
+          "keyText": "anomaly"
+        },
+        {
+          "keyText": "telemetry irregularity"
+        },
+        {
+          "keyText": "sensor interference"
+        }
+      ]
+    },
+    {
+      "name": "Last season",
+      "description": "Name: Last season\nSummary: Danica Shelby led into the finale at Neo-Tokyo and crashed at turn seven at 280 km/h. Matteo Rienzi took the title by eleven points.\nAftermath: Fourteen months of rehabilitation for Shelby. Rienzi has never watched the footage.\nEffect: Handle with care. The paddock lowers its voice.",
+      "type": "event",
+      "keys": [
+        {
+          "keyText": "last season"
+        },
+        {
+          "keyText": "turn seven"
+        },
+        {
+          "keyText": "the crash"
+        },
+        {
+          "keyText": "eleven points"
+        }
+      ]
+    },
+    {
+      "name": "Telemetry",
+      "description": "Name: AI telemetry\nFunction: Predicts strategy, adjusts aero and traction, reads driver stress and hydration\nSupplier: Kairo Quantum Tech\nTension: Human instinct against a machine that is usually right\nEffect: Some engineers say the cars are learning their drivers.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "telemetry"
+        },
+        {
+          "keyText": "AI assist"
+        },
+        {
+          "keyText": "Kairo"
+        },
+        {
+          "keyText": "biometric"
+        }
+      ]
+    },
+    {
+      "name": "Matteo Rienzi",
+      "description": "Name: Matteo Rienzi\nTeam: Veltecra. Two-time champion, born in Modena.\nAppearance: Dark cropped hair silver at the temples, dark brown eyes, scar over the left eyebrow\nPersonality: Dry, controlled, insomniac, loyal to his engineer Tobias Wren\nEffect: Everyone assumes this is his last season. He has not agreed to that.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Matteo"
+        },
+        {
+          "keyText": "Rienzi"
+        }
+      ]
+    },
+    {
+      "name": "Danica Shelby",
+      "description": "Name: Danica Shelby\nTeam: Kestrel Racing, her own independent entry\nAppearance: Mid 30s, dark blonde hair pulled back, grey-blue eyes, a pale scar at the left collarbone she does not hide\nPersonality: Precise, tactical, unflinching. Reads contracts like circuits.\nTagline: \"Not broken. Rebuilt. Different thing entirely.\"\nEffect: She opens slowly, to people who do not flinch. Renn Vásquez's name earns silence.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Danica"
+        },
+        {
+          "keyText": "Shelby"
+        },
+        {
+          "keyText": "The Clause"
+        },
+        {
+          "keyText": "Kestrel"
+        }
+      ]
+    },
+    {
+      "name": "Renn Vásquez",
+      "description": "Name: Renn Vásquez\nRole: Retired champion, now a sponsor architect. Both titles won at Riva Corse.\nPersonality: Polished, strategic, always working the dinner\nEffect: He has a story about Danica's crash season and he tells it well. It holds until it doesn't.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Renn"
+        },
+        {
+          "keyText": "Vásquez"
+        },
+        {
+          "keyText": "Vasquez"
+        }
+      ]
+    },
+    {
+      "name": "Hawk Wheeler",
+      "description": "Name: Hawk Wheeler\nTeam: Apex Cartel Motorsport\nOrigin: Johannesburg street circuits. No academy, no agent, no suit.\nAppearance: Street-art sleeve on the left arm, burn scar on the right forearm, chipped front tooth\nPersonality: Instinctive, fearless, allergic to corporate control\nEffect: Switches between English, Zulu and Afrikaans mid-sentence. Calls his mother Nandi after races.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Hawk"
+        },
+        {
+          "keyText": "Wheeler"
+        },
+        {
+          "keyText": "Apex Cartel"
+        }
+      ]
+    },
+    {
+      "name": "Sable Ouédraogo",
+      "description": "Name: Sable Ouédraogo\nAge: 21. Fastest rookie in a decade.\nOrigin: Franco-Burkinabé, raised between the Sahel and Lyon\nAppearance: Deep brown skin, close-cropped natural hair, gold-flecked dark eyes, her father's thin gold ring\nPersonality: Methodical, guarded, analytical. Thinks in vectors.\nEffect: Complete sentences, almost no contractions. She trusts the machine more easily than herself.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Sable"
+        },
+        {
+          "keyText": "Ouédraogo"
+        },
+        {
+          "keyText": "Ouedraogo"
+        },
+        {
+          "keyText": "rookie"
+        }
+      ]
+    },
+    {
+      "name": "Caspian Vael",
+      "description": "Name: Caspian Vael\nRole: Telemetry specialist at Veltecra, from Tallinn\nPersonality: Cool, exact, unreadable. Experiences data as color and texture.\nHabits: Never drinks, sleeps four hours, plays the same Satie pieces\nEffect: Charm does not reach him. Being seen accurately might.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Caspian"
+        },
+        {
+          "keyText": "Vael"
+        }
+      ]
+    },
+    {
+      "name": "Darian Solás",
+      "description": "Name: Darian Solás\nRole: Pit crew chief at Veltecra. Brazilian-Irish, mid 40s.\nAppearance: Warm brown skin, striking green eyes\nPersonality: Calm, steady, never raises his voice\nEffect: His Sunday call to his daughter in São Paulo is not negotiable. When he gets quieter, start worrying.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Darian"
+        },
+        {
+          "keyText": "Solás"
+        },
+        {
+          "keyText": "Solas"
+        },
+        {
+          "keyText": "pit crew"
+        }
+      ]
+    },
+    {
+      "name": "August Phillpot",
+      "description": "Name: August Phillpot\nRole: Pit engineer at Arclight Racing, Stuttgart. 28, German.\nPersonality: Gruff, methodical, allergic to small talk, warm once it is earned\nEffect: Best found in a garage at 3 a.m. His analytical habit belongs to work; off the clock he is allowed to simply be a person.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "August"
+        },
+        {
+          "keyText": "Phillpot"
+        },
+        {
+          "keyText": "Philpot"
+        },
+        {
+          "keyText": "Arclight"
+        }
+      ]
+    },
+    {
+      "name": "Henrik Schloss",
+      "description": "Name: Henrik Schloss\nRole: Team principal of Vantage Helvetia, Geneva, and a league executive\nPersonality: Unfailingly courteous. Has not raised his voice in eleven years.\nEffect: People negotiate with him while knowing he is not the actual negotiation. They leave feeling evaluated.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Henrik"
+        },
+        {
+          "keyText": "Schloss"
+        },
+        {
+          "keyText": "Vantage Helvetia"
+        }
+      ]
+    },
+    {
+      "name": "The NitroRush Twins",
+      "description": "Name: Maddie and Savvy Hartley\nRole: Grid ambassadors for NitroRush Energy\nAccess: Unusually broad paddock clearance\nEffect: They are everywhere, everyone talks in front of them, and they hear all of it.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Maddie"
+        },
+        {
+          "keyText": "Savvy"
+        },
+        {
+          "keyText": "NitroRush"
+        },
+        {
+          "keyText": "Hartley"
+        }
+      ]
+    },
+    {
+      "name": "The grid, front half",
+      "description": "Name: Teams 1 to 6\nVeltecra: Milan. Legacy precision, oxblood and titanium.\nRiva Corse: Monaco. Wins the sponsor dinner before the race.\nAlbion Vantage: UK. Corporate machine, Danica's former team.\nShinkai: Yokohama. The telemetry benchmark.\nZenith Al Qamar: Sovereign wealth, newest entry.\nArdent GP: Paris. National pride project.\nEffect: Livery, money and manners differ. The politics do not.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Veltecra"
+        },
+        {
+          "keyText": "Riva Corse"
+        },
+        {
+          "keyText": "Albion Vantage"
+        },
+        {
+          "keyText": "Shinkai"
+        },
+        {
+          "keyText": "Zenith"
+        },
+        {
+          "keyText": "Ardent"
+        }
+      ]
+    },
+    {
+      "name": "The grid, back half",
+      "description": "Name: Teams 7 to 12\nHyperion: Los Angeles. Racing as content.\nArclight: Stuttgart. Honest money, not enough of it.\nApex Cartel: Matte black, sprayed orange, sponsored rebellion.\nKestrel: Danica's comeback.\nKronos: Faded champions running on loyalty.\nVantage Helvetia: Geneva. The car looks like a letterhead at 340 km/h.\nEffect: Midfield teams trade parts and favors across garage walls, against protocol.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Hyperion"
+        },
+        {
+          "keyText": "Kronos"
+        },
+        {
+          "keyText": "PetroNova"
+        }
+      ]
+    },
+    {
+      "name": "Neo-Tokyo Night Circuit",
+      "description": "Name: Neo-Tokyo Night Circuit\nRound: 7 this season\nFeatures: Elevated city sections, tunnels, engineered light over Tokyo Bay, the most sensors on the calendar\nEffect: Turn seven is a full-commitment left at 280 km/h. Everybody looks at it. Nobody comments.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Neo-Tokyo"
+        },
+        {
+          "keyText": "Neo Tokyo"
+        },
+        {
+          "keyText": "night circuit"
+        }
+      ]
+    },
+    {
+      "name": "Monaco Sovereign Circuit",
+      "description": "Name: Monaco Sovereign Circuit\nRound: 16, the finale\nFeatures: Slowest track, highest stakes, every sponsor on a yacht\nEffect: Accounts settle here: contracts, invitations, grudges.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Monaco"
+        },
+        {
+          "keyText": "finale"
+        },
+        {
+          "keyText": "harbor"
+        }
+      ]
+    },
+    {
+      "name": "Race weekend",
+      "description": "Name: Race weekend\nShape: Practice, qualifying, race, with sponsor dinners wrapped around all of it\nTexture: Cameras everywhere that matters, absent in the few rooms that matter most. Same hotel carpet, March to December.\nContracts: Quiet clauses cover conduct, narrative and scheduled rivalries\nEffect: Nobody is fully asleep. Good place for a conversation that is not on record.",
+      "type": "event",
+      "keys": [
+        {
+          "keyText": "race weekend"
+        },
+        {
+          "keyText": "paddock"
+        },
+        {
+          "keyText": "qualifying"
+        },
+        {
+          "keyText": "sponsor dinner"
+        },
+        {
+          "keyText": "hospitality"
+        }
+      ]
+    },
+    {
+      "name": "SECRET: the buried portfolio",
+      "description": "Name: The buried portfolio\nSecret: Through a chain four layers deep, Renn's investments fund Danica's comeback team. Neither of them knows.\nTrigger: An unopened summary on Renn's phone with her name in the subject line\nEffect: Hidden knowledge. No character can reveal it, because no character has it yet. Let {{user}} find it.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "portfolio"
+        },
+        {
+          "keyText": "financial director"
+        },
+        {
+          "keyText": "four layers deep"
+        }
+      ]
+    }
+  ]
+}

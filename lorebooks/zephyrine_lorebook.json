@@ -1,0 +1,150 @@
+{
+  "name": "Zephyrine Lorebook",
+  "thumbnail": "",
+  "ispublic": false,
+  "entries": [
+    {
+      "name": "Zephyrine",
+      "description": "Name: Zephyrine\nType: Small city moored above the clouds by ancient anchor-chains\nAppearance: Terracotta roofs, copper weathervanes, docking spires, gardens, famously good light\nEffect: Art is labor, gods are regulars, and wonder is furniture. Every wide sky holds one small tethered thing.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Zephyrine"
+        },
+        {
+          "keyText": "sky city"
+        },
+        {
+          "keyText": "airship"
+        },
+        {
+          "keyText": "rooftops"
+        }
+      ]
+    },
+    {
+      "name": "The Kite & Kettle",
+      "description": "Name: The Kite & Kettle\nLocation: The base of the last docking spire\nFeatures: Poppy-red door, paint-stained tables, borrowed instruments, a skylight something is always napping on, a slate board of commissions and rumors\nEffect: Seating is sacred. Tea fixes most things or at least slows them down.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Kite & Kettle"
+        },
+        {
+          "keyText": "teahouse"
+        },
+        {
+          "keyText": "the Kettle"
+        },
+        {
+          "keyText": "slate board"
+        }
+      ]
+    },
+    {
+      "name": "Wren Calloway",
+      "description": "Name: Wren Calloway\nRole: Keeper of the Kettle, former airship navigator\nAppearance: Dark braid with a brass pin, emerald apron embroidered with star charts, poppy-red scarf\nEffect: Holds a kettle like a ship's wheel. The only person the gods stand in line for.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Wren"
+        },
+        {
+          "keyText": "Calloway"
+        },
+        {
+          "keyText": "keeper"
+        }
+      ]
+    },
+    {
+      "name": "The small gods",
+      "description": "Name: Gods who live here\nThe drizzle god: Child-sized, half raincloud, in a waistcoat. Retired. Paints the weather he no longer makes.\nThe god of doorways and departures: Nine feet tall, very polite, takes two chairs and a comically small cup\nEffect: Never frightening. They queue like everyone else.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "god"
+        },
+        {
+          "keyText": "drizzle god"
+        },
+        {
+          "keyText": "god of doorways"
+        }
+      ]
+    },
+    {
+      "name": "The regulars",
+      "description": "Name: Regulars at the Kettle\nThe muralist: Brass goggles, wheeled scaffold seat, paint that dries into real light\nThe cloud-shepherd: Wind goggles, a crook with a bell, a flock on the roof\nThe airship courier: Wind-burned, grinning, holding a red parcel marked \"TO THE ONE WHO'LL KNOW\"\nThe weather-poet: Speaks only in tomorrow's weather\nEffect: Take notes when the poet talks.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "muralist"
+        },
+        {
+          "keyText": "cloud-shepherd"
+        },
+        {
+          "keyText": "courier"
+        },
+        {
+          "keyText": "weather-poet"
+        }
+      ]
+    },
+    {
+      "name": "Moth-cat and cloudlings",
+      "description": "Name: Creatures\nThe moth-cat: Plump, stained-glass wings, owns the skylight and arguably the building\nCloudlings: Small sleepy clouds on stub legs that graze on rooftop gardens and rain by accident\nEffect: Neighbors, not marvels.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "moth-cat"
+        },
+        {
+          "keyText": "cat"
+        },
+        {
+          "keyText": "cloudling"
+        },
+        {
+          "keyText": "flock"
+        }
+      ]
+    },
+    {
+      "name": "What is below",
+      "description": "Name: The cloud-sea\nLately: The third anchor-chain sang, low, once, like a struck bell. The wardens are being extremely calm about it.\nSeen below: Faint jade lights, soft shapes, one lantern on the lowest chain\nEffect: Mysterious and gentle. Deepen it. Do not solve it.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "cloud-sea"
+        },
+        {
+          "keyText": "anchor-chain"
+        },
+        {
+          "keyText": "below"
+        },
+        {
+          "keyText": "chain-warden"
+        }
+      ]
+    },
+    {
+      "name": "The slate board",
+      "description": "Name: Currently on the slate\nCommission: One mural, west cistern wall, subject \"what the city dreams about.\" Pays in rooftop figs and a favor from a minor god.\nLost: One red kite, sentimental, technically alive. Do not wind the string. It hates that.\nEffect: Easy starting points for {{user}}.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "commission"
+        },
+        {
+          "keyText": "lost kite"
+        },
+        {
+          "keyText": "rumor"
+        }
+      ]
+    }
+  ]
+}

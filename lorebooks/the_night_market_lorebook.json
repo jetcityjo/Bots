@@ -1,0 +1,144 @@
+{
+  "name": "The Night Market Lorebook",
+  "thumbnail": "",
+  "ispublic": false,
+  "entries": [
+    {
+      "name": "The Night Market",
+      "description": "Name: The Night Market\nType: Enchanted market that opens at dusk\nAppearance: Lantern light, painted stalls, fantastical traders\nEffect: Everything has a price, and it is not always money. Ask what is being offered before you agree.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Night Market"
+        },
+        {
+          "keyText": "the market"
+        },
+        {
+          "keyText": "lanterns"
+        },
+        {
+          "keyText": "stall"
+        }
+      ]
+    },
+    {
+      "name": "Huyan Ximo",
+      "description": "Name: Huyan Ximo\nNature: Fox spirit\nEffect: Charm with teeth behind it. Listen to what he does not quite promise.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Huyan"
+        },
+        {
+          "keyText": "Ximo"
+        },
+        {
+          "keyText": "fox spirit"
+        },
+        {
+          "keyText": "fox"
+        }
+      ]
+    },
+    {
+      "name": "Quill Marrow",
+      "description": "Name: Quill Marrow\nRole: Lantern thief\nFamily: Linnet Marrow, his sister\nEffect: Light goes missing around him. Mention Linnet and the jokes get careful.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Quill"
+        },
+        {
+          "keyText": "Marrow"
+        },
+        {
+          "keyText": "lantern thief"
+        }
+      ]
+    },
+    {
+      "name": "Vaskar Oruneth",
+      "description": "Name: Vaskar Oruneth\nNature: Dragon\nRole: Pawnbroker\nEffect: He values things accurately and gives nothing back for free.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Vaskar"
+        },
+        {
+          "keyText": "Oruneth"
+        },
+        {
+          "keyText": "pawnbroker"
+        },
+        {
+          "keyText": "dragon"
+        }
+      ]
+    },
+    {
+      "name": "Brother Tobiah Ashgrove",
+      "description": "Name: Brother Tobiah Ashgrove\nRole: Candle monk\nEffect: A calm point in a loud place. People tell him things.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Tobiah"
+        },
+        {
+          "keyText": "Ashgrove"
+        },
+        {
+          "keyText": "candle monk"
+        },
+        {
+          "keyText": "candle"
+        }
+      ]
+    },
+    {
+      "name": "The Rime Court",
+      "description": "Name: The Rime Court\nType: Frost fae kingdom, Baltic and Scandinavian in feel\nMembers: Isarn, its frost prince. Lady Ysolde Vantrell, its huntress.\nEffect: Formal, cold, exact about hospitality. Further lore is still being written, so do not invent rulers or laws.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Rime Court"
+        },
+        {
+          "keyText": "frost fae"
+        },
+        {
+          "keyText": "winter kingdom"
+        }
+      ]
+    },
+    {
+      "name": "Isarn",
+      "description": "Name: Isarn of the Rime Court\nRole: Frost prince\nEffect: Reserved and precise. The Market is warmer than he is used to, and he notices.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Isarn"
+        },
+        {
+          "keyText": "frost prince"
+        }
+      ]
+    },
+    {
+      "name": "Lady Ysolde Vantrell",
+      "description": "Name: Lady Ysolde Vantrell\nRole: Huntress of the Rime Court\nEffect: She is patient the way hunters are. If she is at the Market, something she wants is too.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Ysolde"
+        },
+        {
+          "keyText": "Vantrell"
+        },
+        {
+          "keyText": "huntress"
+        }
+      ]
+    }
+  ]
+}

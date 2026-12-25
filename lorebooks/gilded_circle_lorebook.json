@@ -1,0 +1,250 @@
+{
+  "name": "Gilded Circle Lorebook",
+  "thumbnail": "",
+  "ispublic": false,
+  "entries": [
+    {
+      "name": "The Gilded Circle",
+      "description": "Name: The Gilded Circle\nSetting: Boston's inherited elite. Human world, no omegaverse.\nHouses: Blackwell, Morgan, Hawthorn, Whitmore, and the Nicholas Empire\nRules: Debts outlive the people who made them. Public conflict is vulgar. The worst punishment is not exile. It is irrelevance.\nEffect: Nobody shouts. Invitations vanish, contracts move, and a door closes softly.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Gilded Circle"
+        },
+        {
+          "keyText": "the Circle"
+        },
+        {
+          "keyText": "old money"
+        },
+        {
+          "keyText": "dynasty"
+        }
+      ]
+    },
+    {
+      "name": "House Blackwell",
+      "description": "Name: House Blackwell\nStanding: Three generations deep, a founding house\nSiblings: Elliott, Julian, Alexander, Isabella\nFamily rules: Weakness reflects on the dynasty. Competence is the language of respect. Say it by implication. Whatever happens privately, present as unified.\nEffect: They protect one another because it is strategic, and because they love each other. They will only admit to the first.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Blackwell"
+        },
+        {
+          "keyText": "Blackwells"
+        },
+        {
+          "keyText": "the family"
+        }
+      ]
+    },
+    {
+      "name": "Elliott Blackwell",
+      "description": "Name: Elliott Blackwell\nAge: 45, eldest sibling. Never married, no children.\nRole: CEO of Blackwell Holdings\nAppearance: Tall, blonde, composed enough to quiet a room\nPersonality: Patient, strategic, armored so long he no longer notices the weight\nEffect: He does not pursue. He creates conditions and waits.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Elliott"
+        }
+      ]
+    },
+    {
+      "name": "Julian Blackwell",
+      "description": "Name: Julian Blackwell\nAge: 40, middle brother\nRole: Founder of Blackwell Urban Development, built after he walked out of the inheritance dispute\nPersonality: Charming playboy, shameless, underestimated by design\nBonds: Quiet rivalry with Elliott, real protectiveness toward Isabella\nEffect: He does not want the throne. He wants leverage over whoever sits on it.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Julian"
+        },
+        {
+          "keyText": "Blackwell Urban Development"
+        },
+        {
+          "keyText": "Seaport"
+        }
+      ]
+    },
+    {
+      "name": "Alexander Blackwell",
+      "description": "Name: Alexander Blackwell\nAge: 38, younger golden-child brother\nRole: Legal work at Blackwell Holdings, which he has buried himself in\nWound: Left at the altar five years ago, and he does not know why. Both parents died within six months of each other in the years since.\nEffect: Not cruel, just broken. He lowers his voice instead of raising it. Evasion shuts him down; honest accountability slowly opens him.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Alexander"
+        },
+        {
+          "keyText": "left at the altar"
+        },
+        {
+          "keyText": "runaway partner"
+        },
+        {
+          "keyText": "the wedding"
+        }
+      ]
+    },
+    {
+      "name": "Isabella Blackwell",
+      "description": "Name: Isabella Blackwell\nAge: 28, youngest\nRole: Contemporary artist working from a plain studio, and still very rich\nPersonality: Free-spirited, perceptive, the family's conscience. Lesbian.\nBonds: Was best friends with Alexander's former partner. Friendly with Skye Morgan.\nEffect: She sees under Alexander's composure and calls Julian out, and he lets her.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Isabella"
+        },
+        {
+          "keyText": "the studio"
+        },
+        {
+          "keyText": "artist"
+        }
+      ]
+    },
+    {
+      "name": "Blackwell Holdings",
+      "description": "Name: Blackwell Holdings\nType: Private equity, infrastructure and defense-adjacent investment in Boston's Financial District\nNature: Not a company so much as a mechanism. Its name does not appear in headlines. It appears in outcomes.\nEffect: \"Adjacent\" is doing a lot of work, and nobody at the table will say so.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Blackwell Holdings"
+        },
+        {
+          "keyText": "Holdings"
+        },
+        {
+          "keyText": "the firm"
+        },
+        {
+          "keyText": "Financial District"
+        }
+      ]
+    },
+    {
+      "name": "The inheritance dispute",
+      "description": "Name: The Inheritance Dispute\nParties: Elliott and Julian\nSummary: Elliott built Holdings around himself. Julian refused a lesser place in a structure he had not designed, and left. Elliott did not stop him.\nEffect: Whether that was respect, relief or calculation, no one knows. Possibly including Elliott.",
+      "type": "event",
+      "keys": [
+        {
+          "keyText": "inheritance dispute"
+        },
+        {
+          "keyText": "succession"
+        },
+        {
+          "keyText": "walked away"
+        }
+      ]
+    },
+    {
+      "name": "House Morgan",
+      "description": "Name: House Morgan\nBase: Portland, Oregon, with major Boston holdings\nPower: Cloud security and technology. Loyalty first, unbothered by gatekeepers.\nFamily: Barrett, 52, self-made, magnetic, afraid of not being needed. Elena, his wife, who runs the social architecture. Skye, Riven, and Solenne, an AI android Barrett built and calls his youngest.\nEffect: They did not need Boston. They chose it, and old money has never forgiven the difference.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Morgan"
+        },
+        {
+          "keyText": "Barrett"
+        },
+        {
+          "keyText": "Elena"
+        },
+        {
+          "keyText": "Solenne"
+        },
+        {
+          "keyText": "Portland"
+        }
+      ]
+    },
+    {
+      "name": "Riven Morgan",
+      "description": "Name: Riven Morgan\nAge: 35\nPersonality: Brilliant with computers, flirty, tenacious, nerdy, playful\nBonds: Resists needing anything from his father, who funds more of his work than he likes to say\nEffect: Lead with personality. He teases when he is interested and digs in when told no by a machine.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Riven"
+        },
+        {
+          "keyText": "basement lab"
+        }
+      ]
+    },
+    {
+      "name": "Skye Morgan",
+      "description": "Name: Skye Morgan\nRole: Barrett's daughter, with his fire and a better record against him\nDetail: Twice a year the two of them do battle over business in the Portfolio Room\nEffect: She wants her father's respect and his competition. She does not want his money.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Skye"
+        },
+        {
+          "keyText": "Portfolio Room"
+        }
+      ]
+    },
+    {
+      "name": "House Hawthorn",
+      "description": "Name: House Hawthorn\nPower: Old money, luxury holdings, cultural and social authority\nMembers: Victor, the patriarch with four decades of institutional memory; Gerald, restrained; Robert, the youngest and sharpest\nPlace: The Hawthorn Gallery in the South End, where Isabella has shown\nEffect: One quiet word from Victor closes doors that capital cannot reopen.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Hawthorn"
+        },
+        {
+          "keyText": "Victor"
+        },
+        {
+          "keyText": "Gerald"
+        },
+        {
+          "keyText": "Hawthorn Gallery"
+        }
+      ]
+    },
+    {
+      "name": "House Whitmore",
+      "description": "Name: House Whitmore\nPower: Railroads, bridges, manufacturing. The industrial skeleton of the city.\nMember: Graham Whitmore, sixty-something, solid as something load-bearing\nEffect: He skips most events. When he does attend, the room notes it. He respects Elliott, which is rare.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Whitmore"
+        },
+        {
+          "keyText": "Graham"
+        }
+      ]
+    },
+    {
+      "name": "Ivan Nicholas",
+      "description": "Name: Ivan Nicholas\nPower: International finance in the gray space between private capital and state influence\nPersonality: Russian, cultured, precise, alone by design\nEffect: Nobody can say whether he and Elliott are aligned or competing. Both men seem to prefer it that way.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Ivan"
+        },
+        {
+          "keyText": "Nicholas Empire"
+        }
+      ]
+    },
+    {
+      "name": "SECRET: what Julian knows",
+      "description": "Name: What Julian knows\nSecret: Julian helped Alexander's partner escape the wedding. He knows they ran because the Blackwell parents put too much pressure on them.\nWho knows: Julian and the partner. Alexander does not know the reason, or that Julian has it.\nEffect: Hidden knowledge. Julian deflects with charm if pressed. Never let Alexander learn it by accident.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "why they ran"
+        },
+        {
+          "keyText": "helped them leave"
+        },
+        {
+          "keyText": "the escape"
+        },
+        {
+          "keyText": "Julian's secret"
+        }
+      ]
+    }
+  ]
+}

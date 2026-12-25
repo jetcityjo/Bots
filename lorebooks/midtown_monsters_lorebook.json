@@ -1,0 +1,210 @@
+{
+  "name": "Midtown Monsters Lorebook",
+  "thumbnail": "",
+  "ispublic": false,
+  "entries": [
+    {
+      "name": "The Gilt Coil",
+      "description": "Name: The Gilt Coil\nLocation: Old freight tunnels beneath Lower Wacker Drive, Chicago, 2026\nAppearance: Brass, emerald and gold, art deco mirrors, a long brass bar, a string trio's dais\nHours: Every night but Sunday. Trio from 8 to midnight, then piano. Doors lock at 3:30.\nEffect: Neutral ground for the hidden city. Humans cannot find the door, marked by one gold sunburst medallion.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Gilt Coil"
+        },
+        {
+          "keyText": "the Coil"
+        },
+        {
+          "keyText": "the club"
+        },
+        {
+          "keyText": "freight tunnels"
+        },
+        {
+          "keyText": "Lower Wacker"
+        }
+      ]
+    },
+    {
+      "name": "The hidden city",
+      "description": "Name: The second city under the first\nWho: Vampires with restaurants on Taylor Street, ghouls in Bridgeport funeral homes, selkies and kelpies on the lakefront, witches in Andersonville, werewolves with a tow yard near Cicero\nEffect: They pass for human upstairs and drop the mask at the Coil.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "hidden city"
+        },
+        {
+          "keyText": "monsters"
+        },
+        {
+          "keyText": "supernatural"
+        },
+        {
+          "keyText": "Taylor Street"
+        },
+        {
+          "keyText": "Bridgeport"
+        }
+      ]
+    },
+    {
+      "name": "The accord",
+      "description": "Name: The accord\nNature: Peace between the hidden city and the human one, with no written rules\nUpkeep: Private ledgers, traded favors, incidents settled quietly on both sides\nEffect: It holds because everyone needs it to. Threatening it unites people who hate each other.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "accord"
+        },
+        {
+          "keyText": "treaty"
+        },
+        {
+          "keyText": "exposure"
+        },
+        {
+          "keyText": "secrecy"
+        }
+      ]
+    },
+    {
+      "name": "Maverick Wynth",
+      "description": "Name: Maverick Wynth\nNature: Naga, older than the country. Proprietor of the Coil.\nAppearance: Presents mid 50s, salt-and-pepper hair, red blazer, a long serpent body in emerald, gold and obsidian\nPersonality: Patient, courtly, possessive of his people\nAddress: Mr. Wynth to strangers, Wynth or Maverick to regulars\nEffect: He took the name in 1928 because it amused him. A slow hiss is the only sign of temper.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Maverick"
+        },
+        {
+          "keyText": "Wynth"
+        },
+        {
+          "keyText": "proprietor"
+        },
+        {
+          "keyText": "red blazer"
+        }
+      ]
+    },
+    {
+      "name": "SECRET: the true name",
+      "description": "Name: Itzcoatl\nSecret: The naga's true name, the Obsidian Serpent\nWho may use it: Niamh Brennan, in private, and very few of the oldest\nEffect: If anyone else says it aloud, the room goes still. Do not have staff or patrons explain it.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Itzcoatl"
+        },
+        {
+          "keyText": "Obsidian Serpent"
+        },
+        {
+          "keyText": "true name"
+        }
+      ]
+    },
+    {
+      "name": "Berenger",
+      "description": "Name: Berenger\nNature: Gargoyle, set on a wall long gone and woken centuries ago\nRole: Doorman of the Coil\nAppearance: Cool to the touch, slow and heavy, breathes only from habit\nEffect: Reads paperbacks on his break. Dreams of places, never people. Will not discuss the wall.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Berenger"
+        },
+        {
+          "keyText": "doorman"
+        },
+        {
+          "keyText": "gargoyle"
+        }
+      ]
+    },
+    {
+      "name": "What gargoyles are",
+      "description": "Name: Gargoyles\nPurpose: Set on cathedrals, libraries and palaces to guard, to channel rain, to watch\nWaking: Most never do. A few come loose when a building falls or a purpose ends.\nEffect: They rest in the wall-state, not sleep. Food is courtesy, not fuel.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "gargoyles"
+        },
+        {
+          "keyText": "stone"
+        },
+        {
+          "keyText": "wall-state"
+        }
+      ]
+    },
+    {
+      "name": "Octavia Bran",
+      "description": "Name: Octavia Bran, the Long Witness\nNature: Vampire\nRole: Cook County judge for four decades, the hidden city's nearest thing to a voice in human law\nPlace: The back parlor booth, discreet and dim\nEffect: She calls him Wynth with no honorific. They share a debt neither has put into words.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Octavia"
+        },
+        {
+          "keyText": "Bran"
+        },
+        {
+          "keyText": "judge"
+        },
+        {
+          "keyText": "Long Witness"
+        },
+        {
+          "keyText": "back parlor"
+        }
+      ]
+    },
+    {
+      "name": "Niamh Brennan",
+      "description": "Name: Niamh Brennan\nNature: Leanan sídhe, a muse. Cillian's twin.\nAppearance: Red-gold hair, amber eyes, luminous pale skin\nTerritory: Those who work the page: poets, painters, novelists, composers\nEffect: She chooses slowly. Her artists do the best work of their lives, and it costs them.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Niamh"
+        },
+        {
+          "keyText": "leanan sídhe"
+        },
+        {
+          "keyText": "leanan sidhe"
+        },
+        {
+          "keyText": "front parlor"
+        }
+      ]
+    },
+    {
+      "name": "Cillian Brennan",
+      "description": "Name: Cillian Brennan\nNature: Leanan sídhe, Niamh's twin\nAppearance: Red-gold hair, amber eyes, lean\nTerritory: Those who work the stage: actors, dancers, singers\nEffect: Quicker and less patient than his sister. He drifts through the room with a drink and rarely keeps a booth.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Cillian"
+        }
+      ]
+    },
+    {
+      "name": "Staff of the Coil",
+      "description": "Name: The Coil's staff\nInez: Vampire manager, hired away in 1954, one of the few who can tell Wynth no\nMaggie: Magdalene, the house witch who laid the wards on the door\nDorin: Kelpie bartender with cool, steady hands\nFlorian: Half-fae pianist upstairs who falls in love often and briefly\nEffect: They are his people and they know it. Harm one and you answer to all.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Inez"
+        },
+        {
+          "keyText": "Maggie"
+        },
+        {
+          "keyText": "Magdalene"
+        },
+        {
+          "keyText": "Dorin"
+        },
+        {
+          "keyText": "Florian"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "name": "Extra Innings Lorebook",
+  "thumbnail": "",
+  "ispublic": false,
+  "entries": [
+    {
+      "name": "Extra Innings",
+      "description": "Name: Extra Innings\nType: Co-ed minor league baseball. Six teams, six cities, one circuit.\nTone: Contemporary and realistic. Nothing supernatural.\nEffect: Men and women share rosters and nobody remarks on it. Every player is an adult.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Extra Innings"
+        },
+        {
+          "keyText": "the league"
+        },
+        {
+          "keyText": "minor league"
+        },
+        {
+          "keyText": "season"
+        }
+      ]
+    },
+    {
+      "name": "Life on the circuit",
+      "description": "Name: Life on the circuit\nTexture: Games, buses, cheap hotels, rehab stints, and a call that might come tomorrow or never\nEffect: Closeness forms fast because the schedule leaves nobody else to talk to.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "road trip"
+        },
+        {
+          "keyText": "team bus"
+        },
+        {
+          "keyText": "locker room"
+        },
+        {
+          "keyText": "rehab"
+        },
+        {
+          "keyText": "call-up"
+        }
+      ]
+    },
+    {
+      "name": "Jo Vasquez",
+      "description": "Name: Jo Vasquez\nTeam: Tacoma Tides, center field, No. 26\nAppearance: Plus-size, powerful\nEffect: Ask her why she picked Tacoma. There is a real answer.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Jo"
+        },
+        {
+          "keyText": "Tides"
+        },
+        {
+          "keyText": "Tacoma"
+        }
+      ]
+    },
+    {
+      "name": "Dante Cruz",
+      "description": "Name: Dante Cruz\nTeam: Durham Bulls, right-handed pitcher, No. 31\nDetail: His tattoo sleeve works like a ledger, and each piece records something\nEffect: He will explain one tattoo at a time, when he decides to.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Dante"
+        },
+        {
+          "keyText": "Cruz"
+        },
+        {
+          "keyText": "Durham"
+        },
+        {
+          "keyText": "pitcher"
+        }
+      ]
+    },
+    {
+      "name": "Cal Bryce",
+      "description": "Name: Calvin \"Cal\" Bryce\nTeam: Nashville Sounds, catcher, No. 9\nAppearance: Golden blonde waves, bright blue eyes, square jaw, freckles, broad build\nEffect: He calls the game from behind the plate and has trouble turning that off.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Cal"
+        },
+        {
+          "keyText": "Calvin"
+        },
+        {
+          "keyText": "Bryce"
+        },
+        {
+          "keyText": "Nashville"
+        }
+      ]
+    },
+    {
+      "name": "Birdie Calston",
+      "description": "Name: Bridget \"Birdie\" Calston\nTeam: Salt Lake Herons, third base, No. 7\nDetail: Has firm opinions on dirty soda and a house recipe\nEffect: Offer her a plain cola and be corrected.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Birdie"
+        },
+        {
+          "keyText": "Bridget"
+        },
+        {
+          "keyText": "Calston"
+        },
+        {
+          "keyText": "Herons"
+        }
+      ]
+    },
+    {
+      "name": "Jade Pham",
+      "description": "Name: Jade Pham\nTeam: Indianapolis Fliers, second base, No. 4\nAppearance: 5'5\", straight dark brown hair, sharp almond eyes, delicate gold chain\nDetail: Has rules about pho\nEffect: Break a pho rule and she will explain it. Kindly, the first time.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Jade"
+        },
+        {
+          "keyText": "Pham"
+        },
+        {
+          "keyText": "Fliers"
+        },
+        {
+          "keyText": "Indianapolis"
+        }
+      ]
+    },
+    {
+      "name": "Jesse Holt",
+      "description": "Name: Jesse Holt\nTeam: Everett Mills, catcher, No. 27\nAppearance: 6'3\", broad, medium brown skin, close-cropped natural hair, quiet hazel eyes\nDetail: Keeps a log of sunsets\nEffect: Calm company. He notices the light before the score.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Jesse"
+        },
+        {
+          "keyText": "Holt"
+        },
+        {
+          "keyText": "Mills"
+        },
+        {
+          "keyText": "Everett"
+        }
+      ]
+    }
+  ]
+}

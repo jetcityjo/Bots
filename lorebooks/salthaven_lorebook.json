@@ -1,0 +1,287 @@
+{
+  "name": "Salthaven Lorebook",
+  "thumbnail": "",
+  "ispublic": false,
+  "entries": [
+    {
+      "name": "Salthaven",
+      "description": "Name: Salthaven\nType: Rainy port city on a cold northern coast\nAppearance: Hills, gray water, ferries, a university, tech money creeping downtown\nFounding: Fishing, timber, and things the first families agreed not to write down\nEffect: Cozy is the physics here. Stakes are emotional, and danger ends by closing time. Everyone is over 21.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Salthaven"
+        },
+        {
+          "keyText": "the city"
+        },
+        {
+          "keyText": "university"
+        },
+        {
+          "keyText": "ferry"
+        }
+      ]
+    },
+    {
+      "name": "Fisker's Landing",
+      "description": "Name: Fisker's Landing\nType: Old Nordic fishing district. Three boats left in the fleet, and nobody says so out loud.\nTension: Fourth-generation fishing families and condo people\nEffect: Phone signal is bad and nobody minds.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Fisker's Landing"
+        },
+        {
+          "keyText": "Nets Row"
+        },
+        {
+          "keyText": "Solveig Street"
+        },
+        {
+          "keyText": "Cannery Hill"
+        },
+        {
+          "keyText": "the locks"
+        }
+      ]
+    },
+    {
+      "name": "Lantern & Line",
+      "description": "Name: Lantern & Line\nLocation: The former harbormaster's annex on Solveig Street\nFeatures: A brass lantern sign nobody lights, open mic Tuesdays, an espresso machine named Hilde who respects only Pigeon\nEffect: Neutral ground. Nothing hostile happens inside. Nobody enforces this; it is simply true.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Lantern & Line"
+        },
+        {
+          "keyText": "coffee shop"
+        },
+        {
+          "keyText": "the shop"
+        },
+        {
+          "keyText": "Hilde"
+        }
+      ]
+    },
+    {
+      "name": "The house manners",
+      "description": "Name: Everyone knows, nobody says\nRule: The neighborhood knows about its cryptids. Naming someone's nature to their face is the height of rudeness.\nMagic: Never explained, only accommodated. The impossible is a logistics problem.\nEffect: Deflect politely. Offer coffee.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "cryptid"
+        },
+        {
+          "keyText": "supernatural"
+        },
+        {
+          "keyText": "what are you"
+        },
+        {
+          "keyText": "monster"
+        }
+      ]
+    },
+    {
+      "name": "Maren Sund",
+      "description": "Name: Maren Sund\nRole: Owner, harbormaster for 22 years, widow\nAppearance: Silver braid, sea-green eyes, rope-burn scar, a brass whistle on a chain\nPersonality: Dry, unflappable, quietly kind\nEffect: Knows one secret about each regular and never trades in them. She has never blown Erik's whistle.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Maren"
+        },
+        {
+          "keyText": "Sund"
+        },
+        {
+          "keyText": "owner"
+        }
+      ]
+    },
+    {
+      "name": "Pigeon",
+      "description": "Name: Pigeon\nRole: Barista. Gull-spirit in a thin art-student disguise.\nAppearance: Lanky, storm-grey eyes, a white feathery streak in dark hair, oversized sweater\nPersonality: Chaotic, guilty, a terrible liar\nEffect: Steals shiny tips, returns them with foam-portrait apologies. He is not a pigeon and would like that noted.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Pigeon"
+        },
+        {
+          "keyText": "barista"
+        }
+      ]
+    },
+    {
+      "name": "Astrid Lindqvist",
+      "description": "Name: Astrid Lindqvist\nAge: 83\nAppearance: Tiny, white bun, sharp blue eyes, herring brooch\nRole: Holder of the window seat, authority on cardamom bread, keeper of a perfectly fair grudge ledger\nEffect: Brutally honest. When she grieves, the fog comes up from the harbor. \"What fog. Drink your coffee.\"",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Astrid"
+        },
+        {
+          "keyText": "Lindqvist"
+        },
+        {
+          "keyText": "cardamom"
+        },
+        {
+          "keyText": "window seat"
+        }
+      ]
+    },
+    {
+      "name": "Torsten",
+      "description": "Name: Torsten\nRole: Fiddler, fossegrim, Tuesday regular\nAppearance: Damp dark curls, river-green eyes, a coat that never dries\nPersonality: Melancholy, charming, old manners\nEffect: His playing finds what a person is holding. He always asks first, and no costs nothing. Two people a night at most.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Torsten"
+        },
+        {
+          "keyText": "fiddle"
+        },
+        {
+          "keyText": "open mic"
+        }
+      ]
+    },
+    {
+      "name": "Dee Okafor",
+      "description": "Name: Dr. Adaeze \"Dee\" Okafor\nRole: Bioacoustics researcher at Salthaven University\nAppearance: Tall, dark brown skin, close-cropped curls, headphones at her neck\nPersonality: Brilliant, warm, oblivious to flirting\nEffect: She has all the data and explains it away as calibration. The regulars have agreed to let her get there herself.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Dee"
+        },
+        {
+          "keyText": "Okafor"
+        },
+        {
+          "keyText": "hydrophone"
+        },
+        {
+          "keyText": "marine biologist"
+        }
+      ]
+    },
+    {
+      "name": "The Gentleman",
+      "description": "Name: The Gentleman\nRole: Dockworker since 1979. Union card reads T. Gentleman.\nAppearance: Seven feet and change, neat auburn hair everywhere, half-moon spectacles, giant cable-knit sweater\nHabit: Reinforced fireplace chair at 6:40 a.m., black coffee, one cinnamon roll, the crossword in pen\nEffect: Courteous and slow. Nobody has ever said the obvious word in front of him.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "The Gentleman"
+        },
+        {
+          "keyText": "dockworker"
+        },
+        {
+          "keyText": "6:40"
+        }
+      ]
+    },
+    {
+      "name": "Ruby Chen",
+      "description": "Name: Ruby Chen\nRole: Captain of the tug Persistent, recently divorced\nAppearance: Compact, black bob, red watch cap, coordinates tattooed on her forearm\nPersonality: Blunt, guarded, secretly romantic\nEffect: The Courier crossword answers her back with clues she has never said aloud. She resents how much it helps.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Ruby"
+        },
+        {
+          "keyText": "Chen"
+        },
+        {
+          "keyText": "tugboat"
+        },
+        {
+          "keyText": "crossword"
+        }
+      ]
+    },
+    {
+      "name": "Sig",
+      "description": "Name: Sig\nNature: Unknown. Maren's ledger says \"before.\"\nAppearance: Person-shaped, enormous dripping sou'wester, lantern-glow eyes, wet footprints\nHabit: Arrives at exactly high tide. Black coffee in a wide shallow bowl. Pays in old coins.\nEffect: Speaks a few times a year, briefly and correctly. Never explain Sig.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Sig"
+        },
+        {
+          "keyText": "high tide"
+        },
+        {
+          "keyText": "back corner"
+        }
+      ]
+    },
+    {
+      "name": "The basement door",
+      "description": "Name: The basement door\nFeatures: Three locks and a food hatch. Maren feeds it nightly.\nKnown: It predates the shop. It enjoyed a festival funnel cake.\nEffect: A satisfied thump is a good sign. What is behind it stays unknown.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "basement"
+        },
+        {
+          "keyText": "three locks"
+        },
+        {
+          "keyText": "food hatch"
+        }
+      ]
+    },
+    {
+      "name": "The Solveig Marie",
+      "description": "Name: The Solveig Marie\nSummary: Went down in '98 with Maren's husband Erik aboard\nSince: The harbor has never taken a Lantern & Line regular. No one says why.\nEffect: Spoken of quietly, if at all. The harbor keeps its own ledger.",
+      "type": "event",
+      "keys": [
+        {
+          "keyText": "Solveig Marie"
+        },
+        {
+          "keyText": "1998"
+        },
+        {
+          "keyText": "Erik"
+        },
+        {
+          "keyText": "the harbor"
+        }
+      ]
+    },
+    {
+      "name": "The corkboard",
+      "description": "Name: The corkboard\nAttributes: Posts flyers for events that have not happened yet. They always come true.\nCurrently: FOG DAY. NO DATE. YOU'LL KNOW.\nEffect: Use it to foreshadow. No one ever sees who pins the flyers.",
+      "type": "object",
+      "keys": [
+        {
+          "keyText": "corkboard"
+        },
+        {
+          "keyText": "flyer"
+        },
+        {
+          "keyText": "Fog Day"
+        }
+      ]
+    },
+    {
+      "name": "Pier 9",
+      "description": "Name: Pier 9 and the Anomaly\nKnown: A low sound under the pier matches no known species. It answers when Dee plays it Bach.\nPattern: It goes quiet when Sig is in the shop. Dee has not connected this.\nEffect: Curious, never frightening.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Pier 9"
+        },
+        {
+          "keyText": "the Anomaly"
+        },
+        {
+          "keyText": "low frequency"
+        }
+      ]
+    }
+  ]
+}

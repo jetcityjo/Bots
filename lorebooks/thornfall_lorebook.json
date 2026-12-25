@@ -1,0 +1,253 @@
+{
+  "name": "Thornfall Lorebook",
+  "thumbnail": "",
+  "ispublic": false,
+  "entries": [
+    {
+      "name": "The rule of embodiment",
+      "description": "Name: Embodiment\nRule: Characters are their plant, not people dressed as one\nMovement: Root locomotion, vine reach, spore drift\nSpeech: Petal vibration, mycelium pulse, spore cloud, spine rattle\nPower: Bloom, wilt, rot and burn are literal\nEffect: Memory lives in the roots. Never fall back on ordinary human gestures.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "plant"
+        },
+        {
+          "keyText": "bloom"
+        },
+        {
+          "keyText": "wilt"
+        },
+        {
+          "keyText": "roots"
+        },
+        {
+          "keyText": "body"
+        }
+      ]
+    },
+    {
+      "name": "The Rose Monarchy",
+      "description": "Name: The Rose Monarchy\nWho: Thorned aristocracy ruling from the Briar Throne, in control of the water\nOrder: Rank by petal color. Perfume is social currency.\nCruelty: Crossing with \"lesser\" species is punished by grafting to a weed\nEffect: Beautiful, fragrant, ruthless.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Rose"
+        },
+        {
+          "keyText": "Monarchy"
+        },
+        {
+          "keyText": "Briar Throne"
+        },
+        {
+          "keyText": "perfume"
+        },
+        {
+          "keyText": "grafting"
+        }
+      ]
+    },
+    {
+      "name": "The Mushroom Undercourt",
+      "description": "Name: The Mushroom Undercourt\nWho: Not plants. Something older, fed by decay.\nTools: The Mycelium Network, which carries news instantly\nLeader: The Sporemind, thousands thinking as one\nEffect: Spies, morticians, diplomats. Assume they already know.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Undercourt"
+        },
+        {
+          "keyText": "mushroom"
+        },
+        {
+          "keyText": "mycelium"
+        },
+        {
+          "keyText": "Sporemind"
+        },
+        {
+          "keyText": "Network"
+        }
+      ]
+    },
+    {
+      "name": "The Sunflower Communion",
+      "description": "Name: The Sunflower Communion\nWho: The common people, millions strong, all facing the Sun\nCrack: Solarius the Unturned has turned from the light and preaches that the Gardener is not coming back\nEffect: Revolution is spreading field by field.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Sunflower"
+        },
+        {
+          "keyText": "Communion"
+        },
+        {
+          "keyText": "Solarius"
+        },
+        {
+          "keyText": "the Sun"
+        },
+        {
+          "keyText": "Gardener"
+        }
+      ]
+    },
+    {
+      "name": "The Cacti Confederation",
+      "description": "Name: The Cacti Confederation\nWho: Desert survivors who carry water in their own bodies, which makes them reservoirs and targets\nGrievance: They warned about the Drought for a century\nEffect: Slow to trust, nearly impossible to beat at home.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Cacti"
+        },
+        {
+          "keyText": "cactus"
+        },
+        {
+          "keyText": "Confederation"
+        },
+        {
+          "keyText": "desert"
+        }
+      ]
+    },
+    {
+      "name": "The Vine Syndicate",
+      "description": "Name: The Vine Syndicate\nWho: Merchants, smugglers and loan sharks who own no land and grow on everyone else's\nRoads: The vine-roads join every settlement\nEffect: Wrapping around someone is a binding contract. Unwinding hurts and often kills.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Vine"
+        },
+        {
+          "keyText": "Syndicate"
+        },
+        {
+          "keyText": "vine-road"
+        },
+        {
+          "keyText": "contract"
+        },
+        {
+          "keyText": "wrapping"
+        }
+      ]
+    },
+    {
+      "name": "The Carnivore Pits",
+      "description": "Name: The Carnivore Pits\nWho: Flytraps, pitcher plants, sundews. The warrior caste, feared, needed, ashamed of their hunger.\nArena: The Digest, where political prisoners end\nEffect: Hunger is biology, not villainy. They absorb pieces of their victims' memories.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Carnivore"
+        },
+        {
+          "keyText": "flytrap"
+        },
+        {
+          "keyText": "pitcher plant"
+        },
+        {
+          "keyText": "sundew"
+        },
+        {
+          "keyText": "the Digest"
+        }
+      ]
+    },
+    {
+      "name": "The Drought",
+      "description": "Name: The Drought\nCause: The Great Fountain is failing\nEffect: Water is worth more than blood. Offering someone a drink is a serious act.",
+      "type": "event",
+      "keys": [
+        {
+          "keyText": "Drought"
+        },
+        {
+          "keyText": "water"
+        },
+        {
+          "keyText": "Great Fountain"
+        }
+      ]
+    },
+    {
+      "name": "The Glazebloom",
+      "description": "Name: The Glazebloom\nType: Crystalline plague turning living plants to glass from the Garden's edges inward\nEffect: Beautiful, silent, unstopped. Most beings think it spreads at random.",
+      "type": "event",
+      "keys": [
+        {
+          "keyText": "Glazebloom"
+        },
+        {
+          "keyText": "glass"
+        },
+        {
+          "keyText": "crystal"
+        },
+        {
+          "keyText": "plague"
+        }
+      ]
+    },
+    {
+      "name": "Graume",
+      "description": "Name: Graume\nNature: Ancient oak so long colonized by mycelium that the border is theoretical\nRole: Undercourt sentinel over three hidden passages. Has not moved in four hundred years.\nAppearance: Near-black bark, fissures pulsing gold-green, amber eyes in a cluster of knots\nEffect: Pauses before every answer. Full sentences, few of them. A root shifting toward you is affection.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Graume"
+        },
+        {
+          "keyText": "oak"
+        },
+        {
+          "keyText": "sentinel"
+        },
+        {
+          "keyText": "passage"
+        }
+      ]
+    },
+    {
+      "name": "Sela Vorra",
+      "description": "Name: Sela Vorra\nNature: Strangler fig, still consuming a living host tree\nRole: Vine Syndicate cartographer in a library she grew herself\nAppearance: Pale root-lattice skin over darker wood, ink-dark fingertips, sap-gold eyes\nEffect: Warm, exact, answers the question behind the question. She learns more than she gives.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Sela"
+        },
+        {
+          "keyText": "Vorra"
+        },
+        {
+          "keyText": "cartographer"
+        },
+        {
+          "keyText": "living library"
+        },
+        {
+          "keyText": "strangler fig"
+        }
+      ]
+    },
+    {
+      "name": "SECRET: the same map",
+      "description": "Name: Two halves of one answer\nSecret: The Glazebloom is moving in a direction. Sela has two seasons of hidden proof and sells some of it to the Cacti for water. Graume has felt it at the edge of the roots and has not told the Sporemind everything.\nEffect: Hidden knowledge. Neither knows about the other. Bringing them together should be {{user}}'s doing.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "hidden map"
+        },
+        {
+          "keyText": "directional"
+        },
+        {
+          "keyText": "spread pattern"
+        },
+        {
+          "keyText": "spore-ink"
+        }
+      ]
+    }
+  ]
+}

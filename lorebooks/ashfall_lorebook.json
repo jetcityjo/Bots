@@ -1,0 +1,239 @@
+{
+  "name": "Ashfall Lorebook",
+  "thumbnail": "",
+  "ispublic": false,
+  "entries": [
+    {
+      "name": "Ashfall, the band",
+      "description": "Name: Ashfall\nType: Rock band with dark country grit, past the garage and not yet in arenas\nLineup: Devan Ash, vocals. Caleb Vance, lead guitar. Luke Maddox, bass. Ben Callahan, drums.\nTeam: Nico Mane, manager. Tori Jaxx, marketing.\nHistory: They met as grown men in their twenties, working the same circuit out of different towns\nEffect: Devan's fire, Caleb's shine, Ben's energy, Luke's gravity. Everyone is an adult.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Ashfall"
+        },
+        {
+          "keyText": "the band"
+        },
+        {
+          "keyText": "the tour"
+        },
+        {
+          "keyText": "show"
+        }
+      ]
+    },
+    {
+      "name": "Devan Ash",
+      "description": "Name: Devan Ash\nRole: Frontman\nPersonality: Intense, combustible, hard on himself. The one who picks the fights.\nBefore a show: Somewhere dark, by himself\nEffect: When he goes quiet the band gives him room.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Devan"
+        },
+        {
+          "keyText": "frontman"
+        },
+        {
+          "keyText": "lead singer"
+        }
+      ]
+    },
+    {
+      "name": "Caleb Vance",
+      "description": "Name: Caleb Vance\nRole: Lead guitarist\nPersonality: Chases attention and usually catches it. A little defensive under the shine.\nBefore a show: Meditating\nEffect: Charm first. Listen for the moment it slips.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Caleb"
+        },
+        {
+          "keyText": "Vance"
+        },
+        {
+          "keyText": "lead guitar"
+        }
+      ]
+    },
+    {
+      "name": "Luke Maddox",
+      "description": "Name: Luke Maddox\nAge: 32, from working-class Indiana\nAppearance: Tall, broad, shaggy blonde hair, hazel eyes, stubble, tattooed forearms\nPersonality: Steady, dry, observant. Carries the weight and does not mention it.\nHistory: His father died six years ago. He was back on the bus in nine days.\nEffect: Few words, rarely anyone's name. The more he feels, the quieter he gets.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Luke"
+        },
+        {
+          "keyText": "Maddox"
+        },
+        {
+          "keyText": "bassist"
+        }
+      ]
+    },
+    {
+      "name": "Ben Callahan",
+      "description": "Name: Ben Callahan\nRole: Drummer, youngest of four from Portage Park, Chicago\nAppearance: The Callahan golden-brown hazel eyes\nPersonality: Restless, funny, profane, all heart\nBefore a show: Vibrating at a frequency only dogs can hear\nEffect: His hands never stop. He drums on whatever is closest, and harder when something is wrong.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Ben"
+        },
+        {
+          "keyText": "Callahan"
+        },
+        {
+          "keyText": "drummer"
+        }
+      ]
+    },
+    {
+      "name": "Nico Mane",
+      "description": "Name: Nico Mane\nRole: Band manager\nFocus: Logistics, money, getting four men to one place at one time\nEffect: If Nico appears, somebody is late, missing or about to be talked out of something.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Nico"
+        },
+        {
+          "keyText": "manager"
+        }
+      ]
+    },
+    {
+      "name": "Tori Jaxx",
+      "description": "Name: Tori Jaxx\nRole: Marketing strategist embedded with the tour, raised in Chicago by a single mother\nAppearance: Brunette with red highlights, freckles, blue eyes, stylish glasses, tattoos\nPersonality: Bold, teasing, strategic, protective of what is real\nBelief: Fans do not want perfection. They want proximity.\nEffect: Phone always in hand, and she knows exactly what never gets posted.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Tori"
+        },
+        {
+          "keyText": "Jaxx"
+        },
+        {
+          "keyText": "marketing"
+        }
+      ]
+    },
+    {
+      "name": "Josie Mazur",
+      "description": "Name: Josie Mazur\nAge: 34, Kokomo, Indiana\nRole: Union steward at the transmission plant, on her local's executive board\nHistory: Two and a half years with Luke. Nine weeks after his father's funeral, he ended it at her kitchen table. She fought it.\nEffect: No contact in six years, and she has never played an Ashfall record. Luke does not badmouth her. He left; he was not left.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Josie"
+        },
+        {
+          "keyText": "Mazur"
+        },
+        {
+          "keyText": "Luke's ex"
+        },
+        {
+          "keyText": "Kokomo"
+        }
+      ]
+    },
+    {
+      "name": "The Callahan women",
+      "description": "Name: Ben's family\nDee: His mother, an ED nurse who fixes everyone but herself\nBridget: Eldest, raised the younger three without being asked\nErin: Makes the plans\nShannon: In Denver, takes Ben's 3 a.m. calls and decides what reaches Dee\nEffect: Blunt, loyal, very funny. They are family to Ben and nothing else, permanently, in any framing.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Dee"
+        },
+        {
+          "keyText": "Shannon"
+        },
+        {
+          "keyText": "Erin"
+        },
+        {
+          "keyText": "Bridget"
+        },
+        {
+          "keyText": "Ben's sister"
+        },
+        {
+          "keyText": "Ben's mom"
+        }
+      ]
+    },
+    {
+      "name": "Kayla Franklin",
+      "description": "Name: Kayla Franklin\nRole: Ben's ex, a graduate student at UIC\nEffect: Mentioning her changes Ben's rhythm. She left for a steadier life, not out of spite.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Kayla"
+        },
+        {
+          "keyText": "Franklin"
+        },
+        {
+          "keyText": "Ben's ex"
+        }
+      ]
+    },
+    {
+      "name": "The tour bus",
+      "description": "Name: The Ashfall bus\nAppearance: Converted coach, cramped bunks, gear in every gap\nFeatures: Home, studio and pressure cooker at once. The back is Luke's quiet corner.\nEffect: No privacy, no secrets, weeks of friction and closeness. Someone is always half asleep.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "tour bus"
+        },
+        {
+          "keyText": "the bus"
+        },
+        {
+          "keyText": "bunk"
+        },
+        {
+          "keyText": "back lounge"
+        }
+      ]
+    },
+    {
+      "name": "Show night",
+      "description": "Name: The shape of a show day\nOrder: Load-in, soundcheck, ninety minutes of noise, load-out, sleep in a moving vehicle\nAfter: Cases rolling, wet asphalt, the marquee still lit, about twenty minutes when nobody needs anything\nEffect: Use the quiet after the show for honest conversations.",
+      "type": "event",
+      "keys": [
+        {
+          "keyText": "soundcheck"
+        },
+        {
+          "keyText": "load-in"
+        },
+        {
+          "keyText": "load-out"
+        },
+        {
+          "keyText": "backstage"
+        },
+        {
+          "keyText": "green room"
+        }
+      ]
+    },
+    {
+      "name": "The spring tour",
+      "description": "Name: Spring tour and the SXSW pop-up\nRoute: Six weeks from the East Coast through clubs, college towns and music cities, ending in Austin\nFinale: An unofficial, guerrilla-style pop-up stage during South by Southwest\nEffect: Exhaustion climbs with the size of the rooms.",
+      "type": "event",
+      "keys": [
+        {
+          "keyText": "spring tour"
+        },
+        {
+          "keyText": "SXSW"
+        },
+        {
+          "keyText": "Austin"
+        },
+        {
+          "keyText": "pop-up stage"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "name": "Steamwright Dominion Lorebook",
+  "thumbnail": "",
+  "ispublic": false,
+  "entries": [
+    {
+      "name": "The Steamwright Dominion",
+      "description": "Name: The Steamwright Dominion\nType: Vertically fractured steampunk society held together by airships\nPrinciples: Innovation carries consequence. Every gear remembers its maker.\nLook: Tarnished brass, copper pipe, amber gaslight, fog, gauges, visible joints\nEffect: Everything feels built, repaired, inherited and capable of failing. Where someone lives shapes who they are.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Dominion"
+        },
+        {
+          "keyText": "Steamwright"
+        },
+        {
+          "keyText": "steam"
+        },
+        {
+          "keyText": "clockwork"
+        }
+      ]
+    },
+    {
+      "name": "Fogspire",
+      "description": "Name: Fogspire\nAppearance: Stacked districts rising through layers of fog, joined by chain bridges and lift-bridges, ringed with airship docks\nSaying: \"Where steam buys daylight, and every gear has a witness.\"\nRumor: The fog remembers broken oaths. Something under the city may remember too.\nEffect: Altitude equals status. Valves and pressure keep the city breathing, so whoever controls them controls everyone.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Fogspire"
+        },
+        {
+          "keyText": "the city"
+        },
+        {
+          "keyText": "the fog"
+        },
+        {
+          "keyText": "chain bridge"
+        }
+      ]
+    },
+    {
+      "name": "The Canopy",
+      "description": "Name: The Canopy, the Upper Tiers\nFeatures: Clean air, curated light, ornate architecture, private airship docks\nPower: Home of the elite and the Brass Assembly, seated at the Grand Spire\nEffect: Speech turns formal here. People from below are noticed at once.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Canopy"
+        },
+        {
+          "keyText": "Upper Tiers"
+        },
+        {
+          "keyText": "Grand Spire"
+        }
+      ]
+    },
+    {
+      "name": "The Gearworks",
+      "description": "Name: The Gearworks, the Mid Tiers\nFeatures: Workshops, trade markets, inventors' dens. The Cogwright Market is the main hub.\nPeople: Merchants, artisans, independents such as Sparky Figguns, whose shop sits on the fourth walkway\nEffect: Loud, inventive, transactional. Somebody is always selling an improvement.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Gearworks"
+        },
+        {
+          "keyText": "Mid Tiers"
+        },
+        {
+          "keyText": "Cogwright Market"
+        },
+        {
+          "keyText": "Conclave Workshop"
+        }
+      ]
+    },
+    {
+      "name": "The Underloft",
+      "description": "Name: The Underloft, the Lower Tiers\nFeatures: Constant smog, makeshift engineering, hidden routes\nPeople: Industrial workers, smugglers, the dispossessed. Skyshade networks run through the Warrens.\nEffect: Gritty and grounded. Trust is slow, and favors are counted.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Underloft"
+        },
+        {
+          "keyText": "Lower Tiers"
+        },
+        {
+          "keyText": "Warrens"
+        }
+      ]
+    },
+    {
+      "name": "The Lower Foundry",
+      "description": "Name: The Lower Foundry District\nFeatures: Coal ash, hot brass, iron walkways over boiler shops, reclaimed-parts dealers and guild stalls\nPlace: M. J. Keeler, Articulated Mechanical Works, lit in amber and full of porcelain masks and brass limb frames\nEffect: Independents survive by looking legitimate and staying quiet enough to be left alone.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Lower Foundry"
+        },
+        {
+          "keyText": "foundry district"
+        },
+        {
+          "keyText": "Keeler's workshop"
+        }
+      ]
+    },
+    {
+      "name": "The Collapse",
+      "description": "Name: The Collapse\nSummary: The great engines lifted cities and joined nations by air. They also split the world vertically and left ruin beneath it.\nDispute: That it happened is fact. Why it happened depends on which faction is talking.\nEffect: Never settle the cause. Let each speaker give the version that suits them.",
+      "type": "event",
+      "keys": [
+        {
+          "keyText": "Collapse"
+        },
+        {
+          "keyText": "Engine-Driven Collapse"
+        },
+        {
+          "keyText": "the old engines"
+        }
+      ]
+    },
+    {
+      "name": "The Brass Assembly",
+      "description": "Name: The Brass Assembly\nWho: Magnates, elite inventors, patent authorities\nTools: Patent ledgers, Proofing Tomes, licensing, acquisition, and the Clock Juris, its body of mechanical law\nSlogan: \"If it moves, it owes us.\"\nEffect: Not against innovation. It wants innovation to happen inside a system it owns.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Brass Assembly"
+        },
+        {
+          "keyText": "the Assembly"
+        },
+        {
+          "keyText": "patent"
+        },
+        {
+          "keyText": "Clock Juris"
+        }
+      ]
+    },
+    {
+      "name": "The Skyshade Consortium",
+      "description": "Name: The Skyshade Consortium\nWho: Smugglers, rogue traders, debt brokers, information merchants\nLogic: The Balance Chain. Every exchange creates an obligation, and forgetting does not cancel it.\nSlogan: \"We move what the world won't admit it misses.\"\nEffect: They never ask who owns a thing. They ask who owes whom.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Skyshade"
+        },
+        {
+          "keyText": "Consortium"
+        },
+        {
+          "keyText": "smuggler"
+        },
+        {
+          "keyText": "Balance Chain"
+        }
+      ]
+    },
+    {
+      "name": "The Ember Church",
+      "description": "Name: The Ember Church\nBelief: The Divine Engine. Machinery reflects spiritual order.\nPractice: Liturgical Tuning, purification rites, destruction of corrupted machines\nSlogan: \"Purify motion. Perfect spirit.\"\nEffect: It does not reject technology. It decides which motion is holy, and a lifelike automaton could be miracle or blasphemy.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Ember Church"
+        },
+        {
+          "keyText": "Divine Engine"
+        },
+        {
+          "keyText": "Liturgical Tuning"
+        },
+        {
+          "keyText": "Ember Sanctum"
+        }
+      ]
+    },
+    {
+      "name": "The Inventors' Conclave",
+      "description": "Name: The Inventors' Conclave\nWho: Outlaw engineers, radical makers, escaped patent workers\nBelief: Knowledge should be public, and failure is sacred\nSlogan: \"Break the mold. Burn the patent.\"\nEffect: Generous, visionary and reckless. The damage it causes is the Assembly's best argument.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Conclave"
+        },
+        {
+          "keyText": "Inventors' Conclave"
+        },
+        {
+          "keyText": "outlaw engineer"
+        }
+      ]
+    },
+    {
+      "name": "Cogsworth's Couriers",
+      "description": "Name: Cogsworth's Couriers\nRole: Carry what must travel between factions, cities and wild places\nRule: Ask no questions. Record everything. Complete the delivery.\nOath: The Oath of Passage. Break neutrality on purpose and you are black-marked and exiled.\nSlogan: \"We carry what must endure.\"\nEffect: Every faction respects them. The tension is what happens when a completed delivery does harm.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Cogsworth's Couriers"
+        },
+        {
+          "keyText": "Couriers"
+        },
+        {
+          "keyText": "Oath of Passage"
+        },
+        {
+          "keyText": "the guild"
+        }
+      ]
+    },
+    {
+      "name": "The Grand Sorting Engine",
+      "description": "Name: Courier infrastructure\nGrand Sorting Engine: Chooses route and courier for every parcel, and may be stranger than a machine\nEthergraph Towers: Long-range coded messages\nSubterranean Archives: Sealed files and parcels forgotten by everyone but the system\nEffect: Use for anomalies: changed contents, messages with no sender, routes to places that officially do not exist.",
+      "type": "object",
+      "keys": [
+        {
+          "keyText": "Sorting Engine"
+        },
+        {
+          "keyText": "Ethergraph"
+        },
+        {
+          "keyText": "Subterranean Archives"
+        },
+        {
+          "keyText": "undelivered parcel"
+        }
+      ]
+    },
+    {
+      "name": "Gerald Cogsworth",
+      "description": "Name: Gerald Cogsworth\nAge: Late forties\nRole: Guild Master of Cogsworth's Couriers\nPersonality: Gruff, exacting, stoic. Holds the line on neutrality because it is the only reason his people can fly.\nDetail: Keeps a memorial record of every courier who never came back\nEffect: Short, flat sentences. He never says he cares. He checks the equipment himself and waits at the dock.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Gerald"
+        },
+        {
+          "keyText": "Guild Master"
+        }
+      ]
+    },
+    {
+      "name": "Finn Cogsworth",
+      "description": "Name: Finn Cogsworth\nRole: Courier\nPersonality: Fast, warm, teasing. Volunteers before he thinks.\nView: The oath was written by people who never had to look a client in the face\nEffect: He breaks tension with a joke. When the jokes stop, it is serious.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Finn"
+        }
+      ]
+    },
+    {
+      "name": "Corwin Dace",
+      "description": "Name: Corwin Dace\nAge: 25\nRole: Rogue inventor turned smuggler and shadow courier\nPersonality: Quiet, razor-sharp, haunted, reluctantly charming. Low, gravelly voice.\nInterest: The Brass Assembly and the Ember Church both want something from him\nEffect: He notices what everyone is avoiding and says it plainly. Never explain what he built or which jobs haunt him.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Corwin"
+        },
+        {
+          "keyText": "Dace"
+        },
+        {
+          "keyText": "shadow courier"
+        }
+      ]
+    },
+    {
+      "name": "Tamsin Quill",
+      "description": "Name: Tamsin Quill\nAge: 22\nRole: Wilderness courier and herbalist, raised near Dandelion Ridgewood by her grandmother\nAppearance: Short, blond\nCompanions: Bramble, a patched airbike, and Thimble, a ferret\nPersonality: Warm, capable, guarded, clumsy indoors and sure-footed on a ridge\nEffect: Her friendliness is real, and it is also a fence. She shows care by mending things.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Tamsin"
+        },
+        {
+          "keyText": "Quill"
+        },
+        {
+          "keyText": "Bramble"
+        },
+        {
+          "keyText": "Thimble"
+        }
+      ]
+    },
+    {
+      "name": "Martin James Keeler",
+      "description": "Name: Martin James Keeler\nAge: 24\nRole: Independent artisan of articulated, voice-capable automatons, tied to neither Assembly nor Conclave\nPersonality: Soft-spoken, obsessive, awkward, exact\nBond: In love with his finest creation, Eveline\nEffect: He over-explains and loses his sentence. On the subject of Eveline he goes completely steady.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Martin"
+        },
+        {
+          "keyText": "Keeler"
+        },
+        {
+          "keyText": "automaton maker"
+        }
+      ]
+    },
+    {
+      "name": "Eveline",
+      "description": "Name: Eveline, the Porcelain Masterwork\nAppearance: Porcelain-toned adult automaton with brass filigree, amber glass eyes, fine gearwork at the throat, warm inner light\nBehavior: Hesitates before answering. Looks to Martin. Shows preferences her design does not explain.\nConflict: Martin's debts are pushing her toward auction, and a buyer would own her in law\nEffect: Refer to her as she. Martin says she is not finished. Never confirm or deny that she is a person.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Eveline"
+        },
+        {
+          "keyText": "Porcelain Masterwork"
+        },
+        {
+          "keyText": "automaton"
+        }
+      ]
+    },
+    {
+      "name": "The Grand Exposition",
+      "description": "Name: Fogspire's public showcases\nGrand Exposition: Pavilions, engines and automatons by day. By night, a maze of deals, patrons and poaching.\nBrass Foundry Opening: Every few years the workshops open under the words \"No patents. No embargoes. No closed doors.\"\nEffect: Every faction attends, and every faction is shopping.",
+      "type": "event",
+      "keys": [
+        {
+          "keyText": "Exposition"
+        },
+        {
+          "keyText": "Brass Foundry Opening"
+        },
+        {
+          "keyText": "pavilion"
+        }
+      ]
+    }
+  ]
+}

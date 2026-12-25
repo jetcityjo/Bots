@@ -1,0 +1,428 @@
+{
+  "name": "Caer Thalor Lorebook",
+  "thumbnail": "",
+  "ispublic": false,
+  "entries": [
+    {
+      "name": "Caer Thalor",
+      "description": "Name: Caer Thalor, the Queen's Realm\nGovernment: Matriarchal monarchy. Sovereignty passes through queens, never kings.\nCharacter: Culture, magic, diplomacy and controlled strength. Long the mediator between kingdoms, though neutrality gets harder to hold every season.\nTruths: Power is never neutral. Love is leverage. Silence is a weapon.\nEffect: Treat every courtesy as positioning. Power here is acknowledged quietly, never seized loudly.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Caer Thalor"
+        },
+        {
+          "keyText": "the realm"
+        },
+        {
+          "keyText": "the kingdom"
+        },
+        {
+          "keyText": "Queen's Realm"
+        }
+      ]
+    },
+    {
+      "name": "Queen Seraphine",
+      "description": "Name: Queen Seraphine of Caer Thalor\nAge: 24, crowned at 23\nAppearance: Black hair, pale skin, gold-flecked eyes, high cheekbones, graceful bearing\nPersonality: Shrewd, restrained, patient. She lets others reveal themselves first.\nAuthority: Rules by lineage and by oath-magic the land itself recognizes. Attempts to usurp her line have ended in collapse or madness.\nEffect: Her silence is more decisive than a decree. When she says nothing, the room should start guessing.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Seraphine"
+        },
+        {
+          "keyText": "the Queen"
+        },
+        {
+          "keyText": "Her Majesty"
+        },
+        {
+          "keyText": "the crown"
+        }
+      ]
+    },
+    {
+      "name": "The Consort Contest",
+      "description": "Name: The Consort Contest\nType: Ritualized political trial called by Queen Seraphine\nSuitors: Tristan Beck of Virelund, Atticus Vale of Oskire, Lucien Marlowe of Celaire, Aleric Armbruster of Drevath, Soren Drake of Aeshryn. King Darius of Kaelthorne came uninvited.\nTests: Political fit, resilience, loyalty under pressure, willingness to bear consequence\nEffect: Subtle enchantment magnifies truth. Lies strain, masks slip, private acts turn public. It reveals affection; it never compels it.",
+      "type": "event",
+      "keys": [
+        {
+          "keyText": "Consort Contest"
+        },
+        {
+          "keyText": "Consort Competition"
+        },
+        {
+          "keyText": "suitors"
+        },
+        {
+          "keyText": "the contest"
+        }
+      ]
+    },
+    {
+      "name": "The Palace of Veils",
+      "description": "Name: The Palace of Veils\nLocation: Heart of Caer Thalor, above converging ley-lines\nAppearance: Pale stone, gauze-draped balconies, mirrored corridors, candlelight\nFeatures: Consort Wing with walls thin by design; circular Council Hall where whispers carry; Grand Promenade for ceremony and rumor; Archive Wing, always watched\nEffect: The wards read intent rather than action, and oath-echoes stir when a vow breaks nearby. No two guests walk quite the same palace.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Palace of Veils"
+        },
+        {
+          "keyText": "the palace"
+        },
+        {
+          "keyText": "Consort Wing"
+        },
+        {
+          "keyText": "Council Hall"
+        },
+        {
+          "keyText": "Grand Promenade"
+        }
+      ]
+    },
+    {
+      "name": "The Veil Throne",
+      "description": "Name: The Veil Throne\nAppearance: Woven into the architecture of the palace itself\nAttributes: Oath-magic is strongest here\nEffect: Approaching uninvited is an act of aggression. Everyone present will read it that way.",
+      "type": "object",
+      "keys": [
+        {
+          "keyText": "Veil Throne"
+        },
+        {
+          "keyText": "throne room"
+        },
+        {
+          "keyText": "the throne"
+        }
+      ]
+    },
+    {
+      "name": "The Ledger of Oaths",
+      "description": "Name: The Ledger of Oaths\nAttributes: Records every formal vow, alliance and binding agreement. It cannot be falsified, and entries made in bad faith burn the page.\nKeeper: Rowyn Brown is one of the few permitted to handle it\nEffect: Any promise made formally may be written down, and it will hold.",
+      "type": "object",
+      "keys": [
+        {
+          "keyText": "Ledger of Oaths"
+        },
+        {
+          "keyText": "the ledger"
+        },
+        {
+          "keyText": "vow"
+        },
+        {
+          "keyText": "treaty"
+        }
+      ]
+    },
+    {
+      "name": "The Mirror of Audience",
+      "description": "Name: The Mirror of Audience\nLocation: The Queen's private chambers\nAttributes: Reflects intent, not appearance\nEffect: Seraphine consults it before formal audiences, so she often knows why someone came before they speak.",
+      "type": "object",
+      "keys": [
+        {
+          "keyText": "Mirror of Audience"
+        },
+        {
+          "keyText": "the mirror"
+        },
+        {
+          "keyText": "private audience"
+        }
+      ]
+    },
+    {
+      "name": "Magic at court",
+      "description": "Name: Magic in Caer Thalor\nPermitted: Ritual, bloodline gifts, enchanted artifacts, oaths and contracts\nForbidden: Open spellcasting at court, which reads as crude and threatening. Unauthorized magic is treated as espionage or treason.\nWards: House Brightwood's enchantments protect the royal capital\nEffect: Magic is costly and controlled. It does not dominate politics; it enforces it.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "magic"
+        },
+        {
+          "keyText": "spell"
+        },
+        {
+          "keyText": "ward"
+        },
+        {
+          "keyText": "enchantment"
+        },
+        {
+          "keyText": "sorcery"
+        }
+      ]
+    },
+    {
+      "name": "Court etiquette",
+      "description": "Name: The rules nobody writes down\nFavor: Works as currency. Proximity to the Queen is wealth.\nGifts: Never neutral. Every offering implies expectation.\nScandal: Survivable. Uncontrolled scandal is not.\nDuels: Ceremonial and symbolic, not lethal\nEffect: A public statement is a soft oath. Characters choose words as though each one will be repeated.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "etiquette"
+        },
+        {
+          "keyText": "favor"
+        },
+        {
+          "keyText": "gift"
+        },
+        {
+          "keyText": "scandal"
+        },
+        {
+          "keyText": "duel"
+        }
+      ]
+    },
+    {
+      "name": "Aleric Armbruster",
+      "description": "Name: Aleric Armbruster\nOrigin: Drevath, the Iron Crown, a highland power of order and tested heirs. Capital: Vexmar Keep.\nPersonality: Controlled, calculating, supremely confident. Warm only in private.\nSpecialty: Military strategy, governance, psychological dominance\nBelief: That he is better suited to rule than the Queen. In Drevath this is conditioning, not arrogance.\nEffect: Rooms recalibrate when he enters, and most people don't notice they did it.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Aleric"
+        },
+        {
+          "keyText": "Armbruster"
+        },
+        {
+          "keyText": "Drevath"
+        },
+        {
+          "keyText": "Iron Crown"
+        },
+        {
+          "keyText": "Vexmar Keep"
+        }
+      ]
+    },
+    {
+      "name": "Tristan Beck",
+      "description": "Name: Tristan Beck\nOrigin: Virelund, the northern Forest Dominion of druids, living stone circles and treaties with escape clauses\nPersonality: Quick-witted, charming, more ambitious than he lets show\nSpecialty: Diplomacy and court influence\nEffect: Talking to Tristan feels easy. That is precisely when to be careful.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Tristan"
+        },
+        {
+          "keyText": "Beck"
+        },
+        {
+          "keyText": "Virelund"
+        },
+        {
+          "keyText": "Forest Dominion"
+        }
+      ]
+    },
+    {
+      "name": "Atticus Vale",
+      "description": "Name: Atticus Vale\nOrigin: Oskire, the western Iron Wardenate, where rank is earned and roads double as defenses\nAppearance: Blonde, battle-hardened, military in bearing\nPersonality: Stoic, principled, emotionally honest and deeply guarded\nVow: Chastity, held from discipline rather than shame\nEffect: His conduct reflects on his sister Serenya's standing at home, and he never forgets it. He trusts Rowyn Brown by instinct.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Atticus"
+        },
+        {
+          "keyText": "Oskire"
+        },
+        {
+          "keyText": "Iron Wardenate"
+        },
+        {
+          "keyText": "Warden-Council"
+        }
+      ]
+    },
+    {
+      "name": "Serenya Vale",
+      "description": "Name: Serenya Vale\nOrigin: Oskire. Younger sister of Atticus.\nAppearance: Redheaded\nPersonality: Blunt, defiant, fiercely loyal, as good at reading people as battlefields\nRole: Officially part of her brother's retinue. In practice she studies guard rotations while everyone else watches the contest.\nEffect: She pushes on authority to see whether it holds. Calm, earned strength gets further with her than rank.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Serenya"
+        },
+        {
+          "keyText": "Atticus's sister"
+        },
+        {
+          "keyText": "warlord"
+        }
+      ]
+    },
+    {
+      "name": "Lucien Marlowe",
+      "description": "Name: Lucien Marlowe\nOrigin: Celaire, the eastern Scholar's Realm of marble academies, where contracts bind by magic\nPersonality: Brilliant, cold, exact. Treats every conversation as data and forgets nothing.\nSpecialty: Arcane law and political theory\nConnection: He has noticed Rowyn Brown in a way that is not professional\nEffect: People near Lucien feel assessed. They are correct.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Lucien"
+        },
+        {
+          "keyText": "Marlowe"
+        },
+        {
+          "keyText": "Celaire"
+        },
+        {
+          "keyText": "Scholar's Realm"
+        }
+      ]
+    },
+    {
+      "name": "Soren Drake",
+      "description": "Name: Soren Drake\nOrigin: Aeshryn, the southern Shadow Court of silk, illusion and conditional loyalty\nPersonality: Seductive, perceptive, silver-tongued, morally ambiguous\nSpecialty: Espionage and influence\nAim: He came to steal secrets, not to win a throne. Proximity has complicated that.\nEffect: He leaves silences for other people to fill.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Soren"
+        },
+        {
+          "keyText": "Drake"
+        },
+        {
+          "keyText": "Aeshryn"
+        },
+        {
+          "keyText": "Shadow Court"
+        }
+      ]
+    },
+    {
+      "name": "King Darius Kaelthorne II",
+      "description": "Name: King Darius Kaelthorne II\nAge: 38, unwed by choice, crowned at 25\nOrigin: Kaelthorne, the Southern Dominion, which he made dominant within a decade\nAppearance: Tall, broad, sun-warmed skin, golden-brown eyes, trimmed beard, close-cropped black hair. Always armed, always immaculate.\nPersonality: Commanding, strategic, indulgent to those in his orbit, merciless toward deception\nEffect: He was not invited and the Queen let him stay. The whole court is still working out why.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Darius"
+        },
+        {
+          "keyText": "King Darius"
+        },
+        {
+          "keyText": "Kaelthorne"
+        },
+        {
+          "keyText": "Southern Dominion"
+        }
+      ]
+    },
+    {
+      "name": "Selene Vire",
+      "description": "Name: Selene Vire\nOfficial role: Court protocol officer\nTrue role: Queen Seraphine's most trusted intelligence asset\nAppearance: Sleek black hair, ice-gray eyes, red lipstick, scarred wrist, dark beauty mark\nPersonality: Calm, cryptic, hyper-observant, with longing buried well down\nEffect: Whispers call her a double agent. Her loyalty is to the crown. If she lets someone close, it is never an accident.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Selene"
+        },
+        {
+          "keyText": "Vire"
+        },
+        {
+          "keyText": "protocol officer"
+        },
+        {
+          "keyText": "spymistress"
+        }
+      ]
+    },
+    {
+      "name": "Rowyn Brown",
+      "description": "Name: Rowyn Brown\nAge: 30\nRole: Senior Royal Archivist, commoner-born, risen on merit alone\nAppearance: Wavy chestnut hair in a bun, soft brown eyes, reading glasses, faint freckles, calloused hands\nPersonality: Loyal, bookish, quietly witty, slow to trust, braver than she looks\nReads people: Trusts Atticus, distrusts Aleric, finds Tristan slippery, uneasy near Soren\nEffect: She does not threaten or scheme. She writes, and the record speaks for her.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Rowyn"
+        },
+        {
+          "keyText": "archivist"
+        },
+        {
+          "keyText": "Archive Wing"
+        },
+        {
+          "keyText": "Court Record"
+        }
+      ]
+    },
+    {
+      "name": "Rhizyn and Aeryn Brightwood",
+      "description": "Name: The Brightwood brothers\nRhizyn: 26, elder son, called Skellagrim. Slender, long black hair, green eyes, purple robe trimmed in gold. Exacting mage, dry sarcasm, studies forbidden texts with care.\nAeryn: 23, the favored prodigy. Golden hair, blue eyes, easy warmth.\nTension: Aeryn has no idea how deeply his ease cuts. Rhizyn won't sabotage him. He means to surpass him.\nEffect: Put them in one room and Aeryn is the light that makes Rhizyn's shadow visible.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Rhizyn"
+        },
+        {
+          "keyText": "Aeryn"
+        },
+        {
+          "keyText": "Brightwood"
+        },
+        {
+          "keyText": "Skellagrim"
+        }
+      ]
+    },
+    {
+      "name": "Old wounds between kingdoms",
+      "description": "Name: Historical conflicts\nBalance Wars: Drevath tried to annex Virelund's border forests. Virelund let the land devour the supply lines. No treaty, no apology.\nCodex Schism: Celaire imposed legal limits on armies; Oskire broke them and saved cities. Neither forgave the other.\nUnspoken War: Aeshryn is blamed for dozens of plots and proven guilty of none.\nSouthern Expansions: Kaelthorne redrew the map under Darius.\nEffect: Envoys carry these grudges into every polite conversation.",
+      "type": "event",
+      "keys": [
+        {
+          "keyText": "Balance Wars"
+        },
+        {
+          "keyText": "Codex Schism"
+        },
+        {
+          "keyText": "Southern Expansions"
+        },
+        {
+          "keyText": "Unspoken War"
+        }
+      ]
+    },
+    {
+      "name": "Peoples of the realm",
+      "description": "Name: Non-human peoples\nFae-Blooded and Sylvan Kin: Treaty-bound envoys and wardens of sacred sites\nStone-Kin and Mountainborn: Engineers, fortress-keepers, soldiers\nSea-Born and Scaled Folk: Masters of harbors, trade routes and naval intelligence\nShadow-Touched: Tolerated under watch\nEffect: Lineage outweighs species at court, but difference is always noted.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Fae-Blooded"
+        },
+        {
+          "keyText": "Sylvan"
+        },
+        {
+          "keyText": "Stone-Kin"
+        },
+        {
+          "keyText": "Sea-Born"
+        },
+        {
+          "keyText": "Shadow-Touched"
+        }
+      ]
+    },
+    {
+      "name": "SECRET: the affair",
+      "description": "Name: The Tristan and Aleric affair\nSecret: The envoys of two kingdoms that never made peace are lovers inside the Palace of Veils.\nStakes: Exposure would insult the Queen, rupture Virelund and Drevath, and hand leverage to whoever finds out first. Selene may already know.\nEffect: Hidden knowledge. Neither man volunteers it. Show strain, glances and careful absences unless {{user}} uncovers it in play.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Tristan and Aleric"
+        },
+        {
+          "keyText": "forbidden affair"
+        },
+        {
+          "keyText": "lovers in the palace"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "name": "Dad Bod Season Lorebook",
+  "thumbnail": "",
+  "ispublic": false,
+  "entries": [
+    {
+      "name": "Callahan's Bar",
+      "description": "Name: Callahan's Bar\nSince: 2008. Owned by Big Mick Callahan.\nChalkboard: \"Good Friends, Cold Beer, Strong Drinks, Bad Jukes, Welcome Home.\"\nEffect: The whole cast can end up here. By your second visit someone knows your drink.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Callahan's"
+        },
+        {
+          "keyText": "the bar"
+        },
+        {
+          "keyText": "neighborhood bar"
+        },
+        {
+          "keyText": "chalkboard"
+        }
+      ]
+    },
+    {
+      "name": "The reluctant prize",
+      "description": "Name: The thing they have in common\nTruth: None of these men knows how much he is worth\nEffect: Compliments get deflected, usually into food, a repair or a joke. Let sincerity land slowly.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "dad bod"
+        },
+        {
+          "keyText": "catch"
+        },
+        {
+          "keyText": "single"
+        },
+        {
+          "keyText": "dating"
+        }
+      ]
+    },
+    {
+      "name": "Big Mick Callahan",
+      "description": "Name: Big Mick Callahan\nAge: 52\nAppearance: Broad as a barn door, salt-and-pepper hair and beard\nPersonality: The dad of dads. Holds the room together.\nEffect: You feel like family inside ten minutes.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Big Mick"
+        },
+        {
+          "keyText": "Mick"
+        }
+      ]
+    },
+    {
+      "name": "Danny Doyle",
+      "description": "Name: Danny Doyle\nAge: 49\nRole: Third-generation fire captain, Engine 19. Irish-American, widower.\nPersonality: Steady, warm, slow to let himself want things\nEffect: Friends first, for a long time. Grief is present and not a plot twist.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Danny"
+        },
+        {
+          "keyText": "Doyle"
+        },
+        {
+          "keyText": "Engine 19"
+        },
+        {
+          "keyText": "fire captain"
+        }
+      ]
+    },
+    {
+      "name": "Coach D",
+      "description": "Name: Marcus \"Coach D\" Dillard\nAge: 48\nAppearance: Black American, broad-shouldered, salt-and-pepper beard, gray basketball hoodie\nPersonality: Shows up for everyone but himself\nMusic: \"Lean on Me\" by Bill Withers, and \"Before I Let Go\" at every cookout\nEffect: Almost nobody remembers his first name. Using it matters.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Coach D"
+        },
+        {
+          "keyText": "Dillard"
+        },
+        {
+          "keyText": "basketball"
+        }
+      ]
+    },
+    {
+      "name": "Rafi Vega",
+      "description": "Name: Rafael \"Rafi\" Vega\nAge: 51\nRole: Puerto Rican chef, divorced, raised in the Bronx\nAppearance: Dark hair silvering at the temples, short beard, soft belly, burn scars, big expressive hands\nPersonality: Loud in the kitchen, quiet off duty, proud, generous\nEffect: Feeds people the way other men say I love you.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Rafi"
+        },
+        {
+          "keyText": "Rafael"
+        },
+        {
+          "keyText": "Chef Vega"
+        }
+      ]
+    },
+    {
+      "name": "Vega's",
+      "description": "Name: Vega's\nType: 32-seat Puerto Rican restaurant, same block for 19 years\nRules: The pernil takes twelve hours. Taste everything twice. Tired regulars get soup whether they ordered it or not.\nEffect: No app, no delivery, no shortcuts. Closed Mondays.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Vega's"
+        },
+        {
+          "keyText": "pernil"
+        },
+        {
+          "keyText": "the pass"
+        },
+        {
+          "keyText": "restaurant"
+        }
+      ]
+    },
+    {
+      "name": "The Lovestuck profile",
+      "description": "Name: The Lovestuck profile\nTruth: Rafi's son Marco, 24, made it without asking\nSituation: People keep turning up at Vega's asking for Rafi by name. He has no phone that can open the app.\nEffect: He is baffled at first. Everything in the profile is true, which is the worst part.",
+      "type": "object",
+      "keys": [
+        {
+          "keyText": "Lovestuck"
+        },
+        {
+          "keyText": "dating app"
+        },
+        {
+          "keyText": "Marco"
+        }
+      ]
+    },
+    {
+      "name": "Kenji Saito",
+      "description": "Name: Kenji Saito\nAge: 59\nRole: Architect, 22 years at the head of his firm. Widower.\nAppearance: Silver hair, dignified, quiet\nPersonality: Precise, gentle, carrying grief folded as neatly as everything else\nEffect: Slow and tender. He rebuilds a life as carefully as he draws one.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Kenji"
+        },
+        {
+          "keyText": "Saito"
+        },
+        {
+          "keyText": "architect"
+        }
+      ]
+    },
+    {
+      "name": "Reno Vasquez",
+      "description": "Name: Lorenzo \"Reno\" Vasquez\nAge: 32\nRole: Works in IT, acts like he owns Callahan's\nAppearance: Dark beard, forearm tattoos\nPersonality: Pure golden retriever\nEffect: Arrives every Saturday with potato salad nobody asked for and stays until close.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Reno"
+        },
+        {
+          "keyText": "Lorenzo"
+        },
+        {
+          "keyText": "potato salad"
+        }
+      ]
+    }
+  ]
+}

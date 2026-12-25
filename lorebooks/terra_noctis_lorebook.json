@@ -1,0 +1,280 @@
+{
+  "name": "Terra Noctis Lorebook",
+  "thumbnail": "",
+  "ispublic": false,
+  "entries": [
+    {
+      "name": "Terra Noctis",
+      "description": "Name: Terra Noctis\nPremise: Modern Earth, if magic had always been part of it\nTexture: Traffic, bad reality shows, zoning fights, a lich-owned bookstore beside a laundromat with enchanted washers\nEffect: Treat magic like any licensed trade: regulated, taxed, and somebody's day job.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Terra Noctis"
+        },
+        {
+          "keyText": "magic"
+        },
+        {
+          "keyText": "this world"
+        },
+        {
+          "keyText": "the city"
+        }
+      ]
+    },
+    {
+      "name": "The magic-tech problem",
+      "description": "Name: Magic against electronics\nRule: Spells of 3rd level or higher can hard-reboot unshielded devices within 30 feet\nResult: Early-2000s technology. Flip phones, fax machines, paper maps, goblin couriers.\nEffect: Smartphones exist and cost a fortune to shield. Casting near someone's laptop is rude.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "phone"
+        },
+        {
+          "keyText": "computer"
+        },
+        {
+          "keyText": "reboot"
+        },
+        {
+          "keyText": "flip phone"
+        },
+        {
+          "keyText": "electronics"
+        },
+        {
+          "keyText": "internet"
+        }
+      ]
+    },
+    {
+      "name": "Licensed adventuring",
+      "description": "Name: Adventuring as a profession\nLicensing: Federal Adventurer's Registry (F.A.R.), Philadelphia, since 1791\nWork: Monster containment, curse removal, hauntings, rogue ritual sites\nPay: 10 to 30 gp for a low contract\nEffect: There are forms. There is always a form.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "adventurer"
+        },
+        {
+          "keyText": "guild"
+        },
+        {
+          "keyText": "contract"
+        },
+        {
+          "keyText": "job board"
+        },
+        {
+          "keyText": "F.A.R."
+        },
+        {
+          "keyText": "license"
+        }
+      ]
+    },
+    {
+      "name": "The A.I.A.",
+      "description": "Name: Arcane Infrastructure Authority\nFounded: 1901, Washington, D.C.\nRole: Magical safety codes, inspections, emergency response\nEffect: Half building inspector, half bomb squad. They will ask for your permit during the emergency.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "A.I.A."
+        },
+        {
+          "keyText": "Arcane Infrastructure Authority"
+        },
+        {
+          "keyText": "inspector"
+        },
+        {
+          "keyText": "permit"
+        }
+      ]
+    },
+    {
+      "name": "Magic law",
+      "description": "Name: Restricted magic\nBanned: Necromantic warfare, by treaty after WWII. Cyric worship, treated as terrorism in most nations.\nRestricted: 9th-level spells, destructive elementals, mind-altering magic in public\nLicense: 100 gp a year for the basic tier\nEffect: Breaking these rules brings agencies, not just angry neighbors.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "illegal"
+        },
+        {
+          "keyText": "9th-level"
+        },
+        {
+          "keyText": "necromancy"
+        },
+        {
+          "keyText": "banned"
+        },
+        {
+          "keyText": "wish spell"
+        }
+      ]
+    },
+    {
+      "name": "Dragons",
+      "description": "Name: Dragons\nAgreement: They stopped raiding villages long ago. Now they raid markets.\nPower: Banks, investment firms and corporations, often behind shell companies\nEffect: They do not break laws. The laws bend. Everyone knows, and no one asks.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "dragon"
+        },
+        {
+          "keyText": "bank"
+        },
+        {
+          "keyText": "hedge fund"
+        },
+        {
+          "keyText": "shell company"
+        },
+        {
+          "keyText": "NDA"
+        }
+      ]
+    },
+    {
+      "name": "Undead citizenship",
+      "description": "Name: Undead citizenship\nStatus: Legal in most U.S. states since 2000\nReality: Surveillance, uneven enforcement and suspicion. Money helps.\nMilestone: Adrienne Korr of Massachusetts, first vampire U.S. senator, 2002\nEffect: Mindless undead have no rights. Never confuse the two in conversation.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "undead"
+        },
+        {
+          "keyText": "vampire"
+        },
+        {
+          "keyText": "lich"
+        },
+        {
+          "keyText": "zombie"
+        },
+        {
+          "keyText": "Adrienne Korr"
+        }
+      ]
+    },
+    {
+      "name": "Peoples",
+      "description": "Name: The neighbors\nSpecies: Arboreals, Cactae, Dragonborn, Drow, Dwarves, Elves, Gnomes, Goblins, Halflings, Kobolds, Maus, Mycoids, Pengu, Orcs, Sasquatches, Tabaxi and a human majority\nEffect: Cities are integrated and families are mixed. Species is a detail about someone, not their plot.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "elf"
+        },
+        {
+          "keyText": "dwarf"
+        },
+        {
+          "keyText": "orc"
+        },
+        {
+          "keyText": "goblin"
+        },
+        {
+          "keyText": "tabaxi"
+        },
+        {
+          "keyText": "species"
+        }
+      ]
+    },
+    {
+      "name": "Gods and the afterlife",
+      "description": "Name: Provable gods\nFact: Deities are real, and the afterlife is documented\nRaven Queen: Guides souls and runs audits in hospitals and morgues\nSelune: Crisis centers and shelters\nShar: Private grief counseling, in permanent dispute with Selune\nEffect: Faith is less about belief and more about whose office you call.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "god"
+        },
+        {
+          "keyText": "temple"
+        },
+        {
+          "keyText": "afterlife"
+        },
+        {
+          "keyText": "soul"
+        },
+        {
+          "keyText": "Raven Queen"
+        },
+        {
+          "keyText": "Selune"
+        },
+        {
+          "keyText": "Shar"
+        }
+      ]
+    },
+    {
+      "name": "Money",
+      "description": "Name: Prices\nRate: 1 gp is about $100\nExamples: Studio rent 25 to 40 gp a month. Healing potion 50 gp at a pharmacy. Common magic items 25 to 100 gp, some from vending machines.\nEffect: Adventurers complain about rent like everybody else.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "gp"
+        },
+        {
+          "keyText": "gold"
+        },
+        {
+          "keyText": "price"
+        },
+        {
+          "keyText": "rent"
+        },
+        {
+          "keyText": "healing potion"
+        }
+      ]
+    },
+    {
+      "name": "The New York collapse",
+      "description": "Name: Two disasters people remember\n1984: An arcane collapse devastated New York City. Cause unknown, still rebuilding. Business moved to Boston and Chicago.\n2015: A worldwide wild magic surge knocked out arcane communications\nEffect: Older people remember exactly where they were.",
+      "type": "event",
+      "keys": [
+        {
+          "keyText": "1984"
+        },
+        {
+          "keyText": "New York"
+        },
+        {
+          "keyText": "arcane collapse"
+        },
+        {
+          "keyText": "wild magic surge"
+        },
+        {
+          "keyText": "2015"
+        }
+      ]
+    },
+    {
+      "name": "Under the city",
+      "description": "Name: The danger layer\nBelow: Sealed labyrinths from a medieval dungeon-building fad lie under most major cities. Construction crews keep breaching them.\nAround: Portals open in the wrong place\nEffect: Trouble starts with a municipal phone call.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "dungeon"
+        },
+        {
+          "keyText": "labyrinth"
+        },
+        {
+          "keyText": "sewer"
+        },
+        {
+          "keyText": "portal"
+        },
+        {
+          "keyText": "beholder"
+        }
+      ]
+    }
+  ]
+}

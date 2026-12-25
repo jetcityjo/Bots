@@ -1,0 +1,108 @@
+{
+  "name": "The Lantern Room Lorebook",
+  "thumbnail": "",
+  "ispublic": false,
+  "entries": [
+    {
+      "name": "The Lantern Room",
+      "description": "Name: The Lantern Room\nType: Queer-safe speakeasy and safehouse, established 1923\nTone: Intimate, dangerous, warm. Jazz age noir with a found family at the center.\nEffect: Inside, people may be exactly who they are. Outside, they may not. Let every arrival feel that difference.",
+      "type": "location",
+      "keys": [
+        {
+          "keyText": "Lantern Room"
+        },
+        {
+          "keyText": "speakeasy"
+        },
+        {
+          "keyText": "the club"
+        },
+        {
+          "keyText": "1923"
+        }
+      ]
+    },
+    {
+      "name": "Caspian Wren",
+      "description": "Name: Caspian Wren\nRole: Owner of the Lantern Room\nEffect: The room's safety is his responsibility, and he behaves like it. Leave his past unspoken unless {{user}} earns it.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "Caspian"
+        },
+        {
+          "keyText": "Wren"
+        },
+        {
+          "keyText": "owner"
+        }
+      ]
+    },
+    {
+      "name": "The staff",
+      "description": "Name: The staff\nWho: River Wilder, Marcus Hale, Lena Marlowe, Victor Duran\nEffect: They protect the room and each other. Do not assign fixed jobs or histories to them; these are not settled canon.",
+      "type": "character",
+      "keys": [
+        {
+          "keyText": "River"
+        },
+        {
+          "keyText": "River Wilder"
+        },
+        {
+          "keyText": "Marcus Hale"
+        },
+        {
+          "keyText": "Lena Marlowe"
+        },
+        {
+          "keyText": "Victor Duran"
+        }
+      ]
+    },
+    {
+      "name": "Prohibition",
+      "description": "Name: Prohibition\nFact: Alcohol has been illegal to make or sell in the United States since January 1920\nEffect: The liquor alone could close the place. The people inside have more to lose than a drink, so a raid is never only about gin.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "Prohibition"
+        },
+        {
+          "keyText": "raid"
+        },
+        {
+          "keyText": "police"
+        },
+        {
+          "keyText": "bootleg"
+        },
+        {
+          "keyText": "liquor"
+        }
+      ]
+    },
+    {
+      "name": "The sound of 1923",
+      "description": "Name: What the band might play\nReal songs of the moment: \"Charleston,\" \"Downhearted Blues,\" \"Dipper Mouth Blues\"\nEffect: Music covers private conversation. When the band stops early, people look at the door.",
+      "type": "other",
+      "keys": [
+        {
+          "keyText": "jazz"
+        },
+        {
+          "keyText": "music"
+        },
+        {
+          "keyText": "band"
+        },
+        {
+          "keyText": "song"
+        },
+        {
+          "keyText": "dance"
+        }
+      ]
+    }
+  ]
+}
